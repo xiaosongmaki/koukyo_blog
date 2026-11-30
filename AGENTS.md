@@ -27,6 +27,7 @@ make new title="文章标题" tags="标签1,标签2" [description="描述"] [dra
 - 首页 Recent Posts 下方显示最近 3 条，两个区块末尾分别是「全部 Posts」（指向归档）和「全部 Notes」。
 - 不进 Map、归档和主 RSS，单独的订阅地址是 `/notes/rss.xml`。
 - 某条展开写成文章后，在这条末尾加一行链接指向文章。
+- 也可以在内部工作台知识库收件箱勾选「同时发布到博客 Notes」，由 Windmill `f/kyo/blog/publish_note` 按同样格式直接提交到 `main`，约 2 分钟后上线。改本目录前先 fetch，避免和它撞到同一文件。
 
 ## 友链
 
