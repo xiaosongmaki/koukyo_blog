@@ -1,5 +1,8 @@
 ---
 import { getCollection } from "astro:content";
+import dayjs from "dayjs";
+import utc from "dayjs/plugin/utc";
+import timezone from "dayjs/plugin/timezone";
 import Main from "@/layouts/Main.astro";
 import Layout from "@/layouts/Layout.astro";
 import Header from "@/components/Header.astro";
@@ -8,12 +11,19 @@ import Card from "@/components/Card.astro";
 import getPostsByGroupCondition from "@/utils/getPostsByGroupCondition";
 import { SITE } from "@/config";
 
+dayjs.extend(utc);
+dayjs.extend(timezone);
+
 // Redirect to 404 page if `showArchives` config is false
 if (!SITE.showArchives) {
   return Astro.redirect("/404");
 }
 
 const posts = await getCollection("blog", ({ data }) => !data.draft);
+
+// Group in the post's display timezone; the build machine (Vercel) runs in UTC
+const localDate = (post: (typeof posts)[number]) =>
+  dayjs(post.data.pubDatetime).tz(post.data.timezone || SITE.timezone);
 
 const months = [
   "January",
@@ -36,9 +46,7 @@ const months = [
   <Main pageTitle="Archives" pageDesc="All the articles I've archived.">
     {
       Object.entries(
-        getPostsByGroupCondition(posts, post =>
-          post.data.pubDatetime.getFullYear()
-        )
+        getPostsByGroupCondition(posts, post => localDate(post).year())
       )
         .sort(([yearA], [yearB]) => Number(yearB) - Number(yearA))
         .map(([year, yearGroup]) => (
@@ -48,7 +56,7 @@ const months = [
             {Object.entries(
               getPostsByGroupCondition(
                 yearGroup,
-                post => post.data.pubDatetime.getMonth() + 1
+                post => localDate(post).month() + 1
               )
             )
               .sort(([monthA], [monthB]) => Number(monthB) - Number(monthA))

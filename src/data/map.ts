@@ -130,6 +130,11 @@ export const MAP_LINES: MapLine[] = [
         kind: "方法",
         takeaway: "每天看收益，93% 是噪音，心理账户反而亏",
       },
+      {
+        slug: "developer-passive-income-platform-research",
+        kind: "经历",
+        takeaway: "看了几十个程序员被动收入平台，最后只剩三个能做",
+      },
     ],
   },
 ];
