@@ -4,6 +4,7 @@ import Breadcrumb from "@/components/Breadcrumb.astro";
 import Layout from "@/layouts/Layout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import Comments from "@/components/Comments.astro";
 import IconArrowLeft from "@/assets/icons/IconArrowLeft.svg";
 import {
   getSortedNotes,
@@ -51,9 +52,11 @@ const date = formatNoteDate(pubDatetime);
       </div>
     </article>
 
+    <Comments />
+
     <nav
       aria-label="Notes"
-      class="mt-14 flex flex-col gap-4 text-sm sm:flex-row sm:justify-between"
+      class="mt-4 flex flex-col gap-4 text-sm sm:flex-row sm:justify-between"
     >
       <a
         href="/notes/"

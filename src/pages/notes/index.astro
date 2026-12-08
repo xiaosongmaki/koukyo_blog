@@ -6,6 +6,7 @@ import Layout from "@/layouts/Layout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import IconRss from "@/assets/icons/IconRss.svg";
+import IconMessage from "@/assets/icons/IconMessage.svg";
 import { getSortedNotes, getNotePath, type Note } from "@/utils/notes";
 import { formatNoteDate, formatNoteWeekday } from "@/utils/formatNoteDate";
 import { SITE } from "@/config";
@@ -143,19 +144,31 @@ for (const note of notes) {
                       <Content />
                     </div>
                   </div>
-                  <button
-                    type="button"
-                    hidden
-                    aria-controls={`note-body-${note.id}`}
-                    aria-expanded="false"
-                    class="group mt-1 cursor-pointer py-1 text-sm text-accent underline-offset-4 hover:underline"
-                  >
-                    <span>展开全文</span>
-                    <IconChevronRight
-                      aria-hidden="true"
-                      class="inline size-3 rotate-90 align-middle group-aria-expanded:-rotate-90"
-                    />
-                  </button>
+                  <div class="mt-1 flex items-center gap-4">
+                    <button
+                      type="button"
+                      hidden
+                      aria-controls={`note-body-${note.id}`}
+                      aria-expanded="false"
+                      class="group cursor-pointer py-1 text-sm text-accent underline-offset-4 hover:underline"
+                    >
+                      <span>展开全文</span>
+                      <IconChevronRight
+                        aria-hidden="true"
+                        class="inline size-3 rotate-90 align-middle group-aria-expanded:-rotate-90"
+                      />
+                    </button>
+                    <a
+                      href={`${getNotePath(note.id)}#comments`}
+                      data-note-comments={getNotePath(note.id)}
+                      aria-label="留言"
+                      title="去留言"
+                      class="ms-auto inline-flex items-center gap-1 py-1 text-sm text-foreground/45 tabular-nums transition-colors hover:text-accent"
+                    >
+                      <IconMessage aria-hidden="true" class="size-4" />
+                      <span data-count />
+                    </a>
+                  </div>
                 </note-preview>
               </li>
             ))}
@@ -178,6 +191,47 @@ for (const note of notes) {
     );
   }
 </style>
+
+<script>
+  import { COMMENTS_ENV_ID } from "@/config";
+
+  // Counts come straight from the Twikoo API so the list page doesn't load
+  // the full comment widget. Links stay usable if the request fails.
+  async function showCommentCounts() {
+    const links = [
+      ...document.querySelectorAll<HTMLAnchorElement>("[data-note-comments]"),
+    ];
+    if (links.length === 0) return;
+    try {
+      const res = await fetch(COMMENTS_ENV_ID, {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          event: "GET_COMMENTS_COUNT",
+          urls: links.map(a => a.dataset.noteComments),
+          includeReply: true,
+        }),
+      });
+      if (!res.ok) return;
+      const { data } = (await res.json()) as {
+        data?: { url: string; count: number }[];
+      };
+      const counts = new Map(data?.map(d => [d.url, d.count]));
+      for (const link of links) {
+        const count = counts.get(link.dataset.noteComments ?? "") ?? 0;
+        if (count === 0) continue;
+        const label = link.querySelector("[data-count]");
+        if (label) label.textContent = String(count);
+        link.setAttribute("aria-label", `${count} 条留言`);
+        link.title = `${count} 条留言`;
+      }
+    } catch {
+      // keep the bare icon
+    }
+  }
+
+  document.addEventListener("astro:page-load", showCommentCounts);
+</script>
 
 <script>
   class NotePreview extends HTMLElement {

@@ -78,6 +78,7 @@ Umami 自托管实例 https://umami.peguni.com ，网站 `blog_kyo`（ID `b259e1
 
 - 后端是单独的 Vercel 项目 `koukyo-comments`（官方 `vercel-min` 模板，只多了锁定 `twikoo-vercel` 版本和 `vercel.json` 里的 `"regions": ["hnd1"]`，用 CLI 从本机部署，不在本仓库），域名 `comments.koukyo.site`，Cloudflare 上是指向 `76.76.21.21` 的 A 记录（仅 DNS）。数据存在 MongoDB Atlas 的东京集群，连接串只放在该项目的环境变量 `MONGODB_URI` 里。
 - 前端脚本在评论区接近视口时才加载，先用 npmmirror，失败再用 jsDelivr，两边带同一个 SRI。升级时前后端版本一起改：后端改 `twikoo-vercel` 版本后重新部署，前端改 `Comments.astro` 里的版本号并重新算 SRI（`curl -sL <url> | openssl dgst -sha384 -binary | openssl base64 -A`）。
+- Notes 每条单独页面 `/notes/<id>/` 底部也有评论区。`/notes/` 列表里每条右下角的小图标链接到该页 `#comments`，页面加载后用一次 `GET_COMMENTS_COUNT` 请求取各条评论数（含回复），为 0 时只显示图标。
 - 管理面板在评论区里点齿轮进入，评论审核、邮件通知、Akismet 都在那里配置。评论按页面路径区分，改文章 slug 会让旧评论对不上。
 
 ## 环境变量

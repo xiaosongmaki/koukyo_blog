@@ -1,4 +1,6 @@
 ---
+import { COMMENTS_ENV_ID } from "@/config";
+
 type Props = { title?: string; copy?: string; placeholder?: string };
 
 const {
@@ -7,8 +9,6 @@ const {
   placeholder = "写下你的想法，支持 Markdown",
 } = Astro.props;
 
-// Twikoo backend: Vercel project `koukyo-comments` (see README「评论」).
-const ENV_ID = "https://comments.koukyo.site";
 const SCRIPT_SRCS = [
   "https://registry.npmmirror.com/twikoo/2.0.17/files/dist/twikoo.min.js",
   "https://cdn.jsdelivr.net/npm/twikoo@2.0.17/dist/twikoo.min.js",
@@ -32,7 +32,7 @@ const SCRIPT_SRI =
   <div
     id="tcomment"
     data-twikoo
-    data-env-id={ENV_ID}
+    data-env-id={COMMENTS_ENV_ID}
     data-srcs={JSON.stringify(SCRIPT_SRCS)}
     data-sri={SCRIPT_SRI}
     data-placeholder={placeholder}

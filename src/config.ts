@@ -21,3 +21,6 @@ export const SITE = {
   lang: "zh-CN",
   timezone: "Asia/Shanghai",
 } as const;
+
+// Twikoo backend: Vercel project `koukyo-comments` (see README「评论」).
+export const COMMENTS_ENV_ID = "https://comments.koukyo.site";
