@@ -4,14 +4,55 @@ import Layout from "@/layouts/Layout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import FriendCard from "@/components/FriendCard.astro";
-import IconArrowRight from "@/assets/icons/IconArrowRight.svg";
-import { FRIENDS } from "@/data/friends";
+import Comments from "@/components/Comments.astro";
+import IconCopy from "@/assets/icons/IconCopy.svg";
+import IconCheck from "@/assets/icons/IconCheck.svg";
+import IconEdit from "@/assets/icons/IconEdit.svg";
+import { FRIENDS, MY_CARD } from "@/data/friends";
 import { SITE } from "@/config";
+
+const basics = [
+  "有自己的域名，开了 HTTPS",
+  "文章是你自己写的，写的是自己的经历和想法",
+  "还在更新：大概有 10 篇以上，最近半年写过新的",
+];
+
+const decline = [
+  "AI 批量生成、搬运或采集的内容",
+  "主要用来放广告、导流或卖课的站点",
+  "以教程和笔记合集为主的博客。写得好的有很多，只是和这里的内容不太搭",
+  "导航站和公司官网",
+  "违法、色情、赌博相关的内容",
+];
+
+const steps = [
+  "先在你的友链页加上本站，信息在下面，点一下就能复制。",
+  "在这页最下面留言，写上博客名称、链接、头像和一句话简介。",
+  "我会去你的博客逛逛，读几篇文章，然后在留言下面回你。",
+];
+
+const myInfo = [
+  { label: "名称", value: MY_CARD.name },
+  { label: "链接", value: MY_CARD.href },
+  { label: "头像", value: MY_CARD.avatar },
+  { label: "简介", value: MY_CARD.desc },
+];
+
+const allInfo = myInfo.map(item => `${item.label}：${item.value}`).join("\n");
+
+const template = [
+  "名称：",
+  "链接：",
+  "头像：",
+  "简介：",
+  "",
+  "（读过哪篇、为什么想交换，愿意的话写两句）",
+].join("\n");
 ---
 
 <Layout
   title={`友链 | ${SITE.title}`}
-  description="koukyo 平时也会去读的个人博客。"
+  description="koukyo 平时也会去读的个人博客，以及怎么和我交换友链。"
 >
   <Header />
   <Main pageTitle="友链">
@@ -30,21 +71,231 @@ import { SITE } from "@/config";
         </ul>
       ) : (
         <p class="mt-8 rounded-lg border border-dashed border-border p-6 text-center text-sm text-foreground/65">
-          还在慢慢认识新朋友，这里暂时空着。
+          还在等第一位朋友。你愿意的话，
+          <a
+            href="#apply"
+            class="text-accent decoration-dashed underline-offset-4 hover:underline"
+          >
+            可以当第一个
+          </a>
+          。
         </p>
       )
     }
 
-    <a
-      href="/friends/apply/"
-      class="group mt-10 inline-flex items-center gap-1 text-sm text-foreground/65 decoration-dashed underline-offset-4 hover:text-accent hover:underline"
+    <section id="apply" class="mt-12 scroll-mt-8 border-t border-border pt-8">
+      <h2 class="text-xl font-semibold tracking-wide">交换友链</h2>
+      <p class="mt-4 leading-relaxed text-foreground/85">
+        我希望这里放的，都是我自己也会去读的博客。如果你读过这里的文章，觉得有点共鸣，很欢迎来交换。要求不多，大概就这几条：
+      </p>
+      <ul class="mt-4 space-y-2.5">
+        {
+          basics.map(item => (
+            <li class="flex gap-3 leading-relaxed">
+              <span aria-hidden="true" class="shrink-0 text-accent">
+                ✓
+              </span>
+              <span class="text-foreground/85">{item}</span>
+            </li>
+          ))
+        }
+      </ul>
+
+      <details class="group mt-5">
+        <summary
+          class="inline-flex cursor-pointer list-none items-center gap-1.5 text-sm text-foreground/65 decoration-dashed underline-offset-4 hover:text-accent hover:underline [&::-webkit-details-marker]:hidden"
+        >
+          <span
+            aria-hidden="true"
+            class="inline-block transition-transform group-open:rotate-90"
+            >›</span
+          >
+          什么样的博客会更合得来
+        </summary>
+        <div
+          class="mt-3 space-y-3 border-s-2 border-border ps-4 text-sm leading-relaxed text-foreground/75"
+        >
+          <p>
+            创业、独立开发、出海、副业、理财、职业选择、在异国生活，写这些的会更合适。别的主题也很好，能读出你自己的想法就行。
+          </p>
+          <p>这几类可能不太合适：</p>
+          <ul class="space-y-1.5">
+            {
+              decline.map(item => (
+                <li class="flex gap-3">
+                  <span aria-hidden="true" class="shrink-0 text-foreground/45">
+                    ·
+                  </span>
+                  <span>{item}</span>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+      </details>
+
+      <h3 class="mt-8 font-semibold">怎么申请</h3>
+      <ol class="mt-3 space-y-3">
+        {
+          steps.map((step, i) => (
+            <li class="flex gap-4 leading-relaxed">
+              <span class="w-5 shrink-0 text-lg font-semibold text-accent tabular-nums">
+                {i + 1}
+              </span>
+              <span class="text-foreground/85">{step}</span>
+            </li>
+          ))
+        }
+      </ol>
+      <p class="mt-4 text-sm leading-relaxed text-foreground/65">
+        不想公开留言的话，发邮件到
+        <a
+          href={`mailto:koukyo@koukyo.site?subject=${encodeURIComponent("友链申请")}`}
+          class="text-accent decoration-dashed underline-offset-4 hover:underline"
+          >koukyo@koukyo.site</a
+        >
+        也行，标题写「友链申请」。
+      </p>
+    </section>
+
+    <section class="mt-10 border-t border-border pt-8">
+      <div class="flex items-baseline justify-between gap-4">
+        <h3 class="font-semibold">本站信息</h3>
+        <button
+          type="button"
+          data-copy={allInfo}
+          class="group inline-flex items-center gap-1.5 text-sm text-foreground/60 transition-colors hover:text-accent data-copied:text-accent"
+        >
+          <IconCopy
+            class="size-4 group-data-copied:hidden"
+            aria-hidden="true"
+          />
+          <IconCheck
+            class="hidden size-4 group-data-copied:block"
+            aria-hidden="true"
+          />
+          <span class="group-data-copied:hidden">复制全部</span>
+          <span class="hidden group-data-copied:inline">已复制</span>
+        </button>
+      </div>
+      <div class="mt-4 max-w-sm">
+        <FriendCard friend={MY_CARD} />
+      </div>
+      <dl class="-mx-3 mt-5">
+        {
+          myInfo.map(item => (
+            <div>
+              <dt class="sr-only">{item.label}</dt>
+              <dd>
+                <button
+                  type="button"
+                  data-copy={item.value}
+                  aria-label={`复制${item.label}`}
+                  class="group flex w-full items-center gap-4 rounded-md px-3 py-2 text-start transition-colors hover:bg-muted/60"
+                >
+                  <span
+                    aria-hidden="true"
+                    class="w-10 shrink-0 text-sm text-foreground/55"
+                  >
+                    {item.label}
+                  </span>
+                  <span class="min-w-0 flex-1 break-all transition-colors group-hover:text-accent">
+                    {item.value}
+                  </span>
+                  <span class="shrink-0 text-foreground/40 transition-colors group-hover:text-accent group-data-copied:text-accent">
+                    <IconCopy
+                      class="size-4 group-data-copied:hidden"
+                      aria-hidden="true"
+                    />
+                    <IconCheck
+                      class="hidden size-4 group-data-copied:block"
+                      aria-hidden="true"
+                    />
+                  </span>
+                </button>
+              </dd>
+            </div>
+          ))
+        }
+      </dl>
+      <p class="mt-5 text-sm leading-relaxed text-foreground/65">
+        如果链接很久打不开，或者一年多没更新，我会先把它从列表里拿下来。哪天恢复了，告诉我一声就好。
+      </p>
+    </section>
+
+    <hr class="mt-10 border-dashed border-border" />
+
+    <Comments
+      title="留言申请"
+      copy="按下面的格式写就行。邮箱只用来显示头像，不会公开。"
+      placeholder="博客名称、链接、头像、一句话简介，写在这里就好"
     >
-      想交换友链的话，可以看看这里
-      <IconArrowRight
-        aria-hidden="true"
-        class="size-4 transition-transform group-hover:translate-x-1 rtl:-rotate-180"
-      />
-    </a>
+      <button
+        type="button"
+        data-fill-template={template}
+        class="mt-4 inline-flex items-center gap-1.5 rounded-full border border-dashed border-border px-3.5 py-1.5 text-sm text-foreground/70 transition-colors hover:border-accent hover:text-accent"
+      >
+        <IconEdit class="size-4" aria-hidden="true" />
+        填入申请模板
+      </button>
+    </Comments>
   </Main>
   <Footer />
 </Layout>
+
+<script>
+  document.addEventListener("astro:page-load", () => {
+    document
+      .querySelectorAll<HTMLButtonElement>("button[data-copy]")
+      .forEach(button => {
+        button.addEventListener("click", async () => {
+          await navigator.clipboard.writeText(button.dataset.copy ?? "");
+          button.dataset.copied = "";
+          setTimeout(() => delete button.dataset.copied, 1500);
+        });
+      });
+
+    const fill = document.querySelector<HTMLButtonElement>(
+      "button[data-fill-template]"
+    );
+    fill?.addEventListener("click", async () => {
+      const comments = document.querySelector<HTMLElement>("#comments");
+      comments?.scrollIntoView({ behavior: "smooth", block: "start" });
+      const textarea = await waitForTextarea(comments);
+      if (!textarea) return;
+      const template = fill.dataset.fillTemplate ?? "";
+      if (!textarea.value.includes(template.split("\n")[0])) {
+        textarea.value = textarea.value.trim()
+          ? `${textarea.value.trimEnd()}\n\n${template}`
+          : template;
+        // Twikoo binds the textarea with v-model, which only listens for input events.
+        textarea.dispatchEvent(new Event("input", { bubbles: true }));
+      }
+      textarea.focus({ preventScroll: true });
+      const firstField = textarea.value.indexOf(template.split("\n")[0]);
+      const caret = firstField + template.indexOf("：") + 1;
+      textarea.setSelectionRange(caret, caret);
+    });
+  });
+
+  // Twikoo mounts lazily when the comments section nears the viewport.
+  function waitForTextarea(root: HTMLElement | null, timeout = 8000) {
+    const find = () =>
+      root?.querySelector<HTMLTextAreaElement>(".tk-submit textarea") ?? null;
+    return new Promise<HTMLTextAreaElement | null>(resolve => {
+      const found = find();
+      if (found || !root) return resolve(found);
+      const observer = new MutationObserver(() => {
+        const el = find();
+        if (!el) return;
+        observer.disconnect();
+        resolve(el);
+      });
+      observer.observe(root, { childList: true, subtree: true });
+      setTimeout(() => {
+        observer.disconnect();
+        resolve(find());
+      }, timeout);
+    });
+  }
+</script>

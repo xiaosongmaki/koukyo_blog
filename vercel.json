@@ -2,6 +2,7 @@
   "trailingSlash": true,
   "redirects": [
     { "source": "/tags/", "destination": "/map/", "permanent": true },
-    { "source": "/tags/:path*/", "destination": "/map/", "permanent": true }
+    { "source": "/tags/:path*/", "destination": "/map/", "permanent": true },
+    { "source": "/friends/apply/", "destination": "/friends/#apply", "permanent": true }
   ]
 }
