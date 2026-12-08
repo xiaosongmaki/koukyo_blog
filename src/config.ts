@@ -4,7 +4,7 @@ export const SITE = {
   profile: "https://koukyo.site/",
   desc: "毕业即创业，探索财务自由与人生自主权的个人博客。",
   title: "koukyo.",
-  ogImage: "og-image.png",
+  ogImage: "og.png",
   lightAndDarkMode: true,
   postPerIndex: 2,
   postPerPage: 4,

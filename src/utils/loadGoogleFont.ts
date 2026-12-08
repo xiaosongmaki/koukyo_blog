@@ -1,3 +1,11 @@
+type FontConfig = {
+  name: string;
+  font: string;
+  weight: number;
+  style: string;
+  asciiOnly?: boolean;
+};
+
 async function loadGoogleFont(
   font: string,
   text: string,
@@ -30,17 +38,34 @@ async function loadGoogleFont(
   return res.arrayBuffer();
 }
 
+function uniqueChars(text: string): string {
+  return Array.from(new Set(text)).join("") || " ";
+}
+
+function uniqueAsciiChars(text: string): string {
+  const ascii = text.replace(/[^\x20-\x7E]/g, "");
+  return uniqueChars(ascii || "0");
+}
+
 async function loadGoogleFonts(
   text: string
 ): Promise<
   Array<{ name: string; data: ArrayBuffer; weight: number; style: string }>
 > {
-  // Noto Sans SC 同时覆盖中文和拉丁字符，避免方块。
-  const fontsConfig = [
+  const allText = uniqueChars(text);
+  const asciiText = uniqueAsciiChars(text);
+
+  const fontsConfig: FontConfig[] = [
+    {
+      name: "Noto Serif SC",
+      font: "Noto+Serif+SC",
+      weight: 700,
+      style: "normal",
+    },
     {
       name: "Noto Sans SC",
       font: "Noto+Sans+SC",
-      weight: 400,
+      weight: 500,
       style: "normal",
     },
     {
@@ -49,16 +74,32 @@ async function loadGoogleFonts(
       weight: 700,
       style: "normal",
     },
+    {
+      name: "JetBrains Mono",
+      font: "JetBrains+Mono",
+      weight: 400,
+      style: "normal",
+      asciiOnly: true,
+    },
+    {
+      name: "JetBrains Mono",
+      font: "JetBrains+Mono",
+      weight: 500,
+      style: "normal",
+      asciiOnly: true,
+    },
   ];
 
-  const fonts = await Promise.all(
-    fontsConfig.map(async ({ name, font, weight, style }) => {
-      const data = await loadGoogleFont(font, text, weight);
+  return Promise.all(
+    fontsConfig.map(async ({ name, font, weight, style, asciiOnly }) => {
+      const data = await loadGoogleFont(
+        font,
+        asciiOnly ? asciiText : allText,
+        weight
+      );
       return { name, data, weight, style };
     })
   );
-
-  return fonts;
 }
 
 export default loadGoogleFonts;
