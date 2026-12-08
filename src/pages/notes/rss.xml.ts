@@ -10,7 +10,7 @@ export async function GET() {
     site: SITE.website,
     items: notes.map(note => ({
       link: getNotePath(note.id),
-      title: getNoteExcerpt(note, 30),
+      title: note.data.rssTitle ?? getNoteExcerpt(note, 30),
       pubDate: note.data.pubDatetime,
       content: note.rendered?.html,
     })),

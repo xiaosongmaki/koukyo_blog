@@ -30,6 +30,8 @@ const notes = defineCollection({
   schema: z.object({
     pubDatetime: z.date(),
     draft: z.boolean().optional(),
+    mainRss: z.boolean().optional(),
+    rssTitle: z.string().optional(),
   }),
 });
 

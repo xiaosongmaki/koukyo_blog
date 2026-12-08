@@ -21,11 +21,11 @@ make new title="文章标题" tags="标签1,标签2" [description="描述"] [dra
 
 ## Notes（短想法）
 
-短想法放在 `src/data/notes/`，用 `make note` 按当前时间建文件（如 `2026-11-28-1430.md`），frontmatter 只有 `pubDatetime`（可加 `draft: true`），正文直接写，不需要标题。
+短想法放在 `src/data/notes/`，用 `make note` 按当前时间建文件（如 `2026-11-28-1430.md`），frontmatter 只有 `pubDatetime`（可加 `draft: true`、`mainRss: true`、`rssTitle`），正文直接写，不需要标题。
 
 - 列表页 `/notes/` 显示全文，每条也有单独页面 `/notes/<文件名>/`，标题和描述取正文开头。
 - 首页 Recent Posts 下方显示最近 3 条，两个区块末尾分别是「全部 Posts」（指向归档）和「全部 Notes」。
-- 不进 Map、归档和主 RSS，单独的订阅地址是 `/notes/rss.xml`。
+- 不进 Map 和归档，单独的订阅地址是 `/notes/rss.xml`。默认也不进主 RSS（`/rss.xml`）；值得推给主订阅者的那条加 `mainRss: true`，会带全文按发布时间混进主 RSS。RSS 里的标题默认取正文前 30 字，想自己定就写 `rssTitle: "..."`，两个 RSS 都用它。
 - 某条展开写成文章后，在这条末尾加一行链接指向文章。
 - 也可以在内部工作台知识库收件箱勾选「同时发布到博客 Notes」，由 Windmill `f/kyo/blog/publish_note` 按同样格式直接提交到 `main`，约 2 分钟后上线。改本目录前先 fetch，避免和它撞到同一文件。
 
