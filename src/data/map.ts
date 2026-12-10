@@ -101,6 +101,11 @@ export const MAP_LINES: MapLine[] = [
         kind: "经历",
         takeaway: "看到需求离真的开始还很远，先补上出海路径和模板",
       },
+      {
+        slug: "startup-equity-split",
+        kind: "方法",
+        takeaway: "出钱和出力怎么按风险阶段分股，以及怎么提前谈好止损和工资",
+      },
     ],
   },
   {
