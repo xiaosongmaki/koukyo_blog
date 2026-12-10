@@ -22,5 +22,7 @@ export const SITE = {
   timezone: "Asia/Shanghai",
 } as const;
 
+export const TIP_URL = "https://afdian.com/a/koukyo";
+
 // Twikoo backend: Vercel project `koukyo-comments` (see README「评论」).
 export const COMMENTS_ENV_ID = "https://comments.koukyo.site";

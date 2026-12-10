@@ -34,4 +34,8 @@ make new title="文章标题" tags="标签1,标签2" [description="描述"] [dra
 
 友链数据在 `src/data/friends.ts`，新朋友加在 `FRIENDS` 末尾（名称、链接、头像地址、一句话简介）。`/friends/` 是列表页，入口是首页简介区和页脚里与「开往」并排的「友链」按钮，不放导航。申请说明和评论区都在 `/friends/` 列表下方（锚点 `#apply`），访客直接在评论区留言申请，也可以发邮件。旧地址 `/friends/apply/` 由 `vercel.json` 跳转到 `/friends/#apply`。
 
+## 打赏
+
+爱发电主页地址是 `src/config.ts` 里的 `TIP_URL`。正文结束处放 `TipJar.astro`（在 Map 脉络和订阅框之前），点击记为 Umami 事件 `tip-click`（`source=post`）。Newsletter 邮件底部链接到 `/tip/?ref=newsletter`：邮件里跑不了统计脚本，这个中转页先记一次 `tip-click`（`source` 取 `ref`），再跳到爱发电。
+
 frontmatter 的 `tags` 仍然保留（RSS 和以后可能用到），优先复用已有标签：`创业` `反思` `留学` `自我介绍` `自由` `日本生活` `财务自由` `被动收入` `自动化` `随笔`

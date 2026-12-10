@@ -1,0 +1,59 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import Header from "@/components/Header.astro";
+import Footer from "@/components/Footer.astro";
+import { SITE, TIP_URL } from "@/config";
+
+// Emails can't run Umami, so the newsletter links here (with ?ref=newsletter)
+// to get counted before the reader is sent on to 爱发电.
+---
+
+<Layout
+  title={`请我喝杯咖啡 | ${SITE.title}`}
+  description="通过爱发电支持 koukyo. 继续写下去。"
+  noindex
+>
+  <Header />
+  <main id="main-content" class="app-layout mb-16">
+    <section class="pt-12 pb-10">
+      <h1 class="mb-4 text-3xl font-bold sm:text-4xl">请我喝杯咖啡</h1>
+      <p class="leading-relaxed text-foreground/80">
+        正在跳转到爱发电，谢谢你的支持。
+      </p>
+      <a
+        data-tip-target
+        href={TIP_URL}
+        class="mt-6 inline-flex items-center text-accent decoration-dashed underline-offset-4 hover:underline"
+      >
+        没有自动跳转的话，点这里 →
+      </a>
+    </section>
+  </main>
+  <Footer />
+</Layout>
+
+<script is:inline data-astro-rerun>
+  (function () {
+    const target = document.querySelector("[data-tip-target]");
+    if (!target) return;
+    const source = new URLSearchParams(location.search).get("ref") || "direct";
+    let done = false;
+    const go = () => {
+      if (done) return;
+      done = true;
+      location.replace(target.href);
+    };
+    // Never hold the reader longer than this, even if Umami is blocked.
+    setTimeout(go, 1500);
+    const started = Date.now();
+    (function waitForUmami() {
+      if (window.umami) {
+        Promise.resolve(window.umami.track("tip-click", { source }))
+          .catch(() => {})
+          .finally(go);
+      } else if (Date.now() - started < 1200) {
+        setTimeout(waitForUmami, 100);
+      }
+    })();
+  })();
+</script>
