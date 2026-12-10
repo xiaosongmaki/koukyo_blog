@@ -6,7 +6,14 @@ export type Friend = {
 };
 
 // 按交换时间先后排列，新朋友加在末尾。头像用对方站点上的图片地址，打不开时显示名字首字。
-export const FRIENDS: Friend[] = [];
+export const FRIENDS: Friend[] = [
+  {
+    name: "土木坛子",
+    href: "https://tumutanzi.com/",
+    avatar: "https://tumutanzi.com/favicon-32x32.png",
+    desc: "和光同尘、与时舒卷",
+  },
+];
 
 export const MY_CARD = {
   name: "koukyo.",
