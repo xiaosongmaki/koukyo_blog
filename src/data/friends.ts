@@ -19,6 +19,12 @@ export const FRIENDS: Friend[] = [
     avatar: "https://hutusi.com/logo-256x256.jpg",
     desc: "一个充满好奇心的人记录学习与思考，探索技术与人文思想交汇的地方。",
   },
+  {
+    name: "朝朝听雨",
+    href: "https://rainzt.cn/",
+    avatar: "https://rainzt.cn/favicon/xiaoai-avatar-192.png?v=20261028",
+    desc: "物物而不物于物，念念而不念于念",
+  },
 ];
 
 export const MY_CARD = {
