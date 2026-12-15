@@ -13,6 +13,12 @@ export const FRIENDS: Friend[] = [
     avatar: "https://tumutanzi.com/favicon-32x32.png",
     desc: "和光同尘、与时舒卷",
   },
+  {
+    name: "胡涂说",
+    href: "https://hutusi.com/",
+    avatar: "https://hutusi.com/logo-256x256.jpg",
+    desc: "一个充满好奇心的人记录学习与思考，探索技术与人文思想交汇的地方。",
+  },
 ];
 
 export const MY_CARD = {
