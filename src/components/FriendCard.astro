@@ -10,18 +10,18 @@ const { friend } = Astro.props;
   href={friend.href}
   target="_blank"
   rel="noopener"
-  class="group flex h-full items-center gap-4 rounded-lg border border-border p-4 transition-colors hover:border-accent"
+  class="group flex h-full items-center gap-3.5 rounded-lg border border-border px-4 py-3 transition-colors hover:border-accent"
 >
   <span
     aria-hidden="true"
-    class="relative grid size-12 shrink-0 place-items-center overflow-hidden rounded-full bg-muted text-lg font-semibold text-foreground/70"
+    class="relative grid size-10 shrink-0 place-items-center overflow-hidden rounded-full bg-muted text-base font-semibold text-foreground/70"
   >
     {Array.from(friend.name)[0]}
     <img
       src={friend.avatar}
       alt=""
-      width="48"
-      height="48"
+      width="40"
+      height="40"
       loading="lazy"
       decoding="async"
       referrerpolicy="no-referrer"
@@ -33,7 +33,10 @@ const { friend } = Astro.props;
     <span class="block truncate font-semibold group-hover:text-accent">
       {friend.name}
     </span>
-    <span class="mt-0.5 line-clamp-2 block text-sm text-foreground/70">
+    <span
+      title={friend.desc}
+      class="mt-0.5 block truncate text-sm text-foreground/70"
+    >
       {friend.desc}
     </span>
   </span>
