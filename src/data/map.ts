@@ -19,7 +19,7 @@ export type MapLine = {
 };
 
 export const MAP_INTRO =
-  "我的文章主要有三条线：一是一路走来的经历，二是自己摸索出的创业理念，三是尝试让收入不再绑死在时间上的财务规划。";
+  "我的文章主要有四条线：一是一路走来的经历，二是自己摸索出的创业理念，三是尝试让收入不再绑死在时间上的财务规划，四是关于日常万物的思考与思维模型。";
 
 export const START_HERE = [
   "hello-world",
@@ -139,6 +139,35 @@ export const MAP_LINES: MapLine[] = [
         slug: "developer-passive-income-platform-research",
         kind: "经历",
         takeaway: "看了几十个程序员被动收入平台，最后只剩三个能做",
+      },
+    ],
+  },
+  {
+    id: "thinking",
+    name: "思维模型",
+    color: "#5b6ee1",
+    question: "面对日常和工作里的各种问题，怎么建立自己的思考框架？",
+    intro: "关于日常万物的观察和反思，把零散的体感沉淀成可以复用的思维模型。",
+    stations: [
+      {
+        slug: "long-termism-needs-measurable-metrics",
+        kind: "方法",
+        takeaway: "冷启动没有外部反馈时，给自己造一把能衡量的尺子",
+      },
+      {
+        slug: "observation-frequency-noise",
+        kind: "方法",
+        takeaway: "看太勤会把噪音当信号，拉长观测周期反而更准",
+      },
+      {
+        slug: "byproduct-thinking",
+        kind: "方法",
+        takeaway: "比起凭空造东西，顺手把日常重复动作做成副产品更省力",
+      },
+      {
+        slug: "ai-workflow-backlog-attention",
+        kind: "方法",
+        takeaway: "并发跑 Agent 时用 Backlog 接住零散念头，把注意力留给真正重要的事",
       },
     ],
   },
