@@ -24,6 +24,12 @@ export const SOCIALS: Social[] = [
     icon: IconGitHub,
   },
   {
+    name: "X",
+    href: "https://x.com/koukyo_",
+    linkTitle: `${SITE.title} on X`,
+    icon: IconBrandX,
+  },
+  {
     name: "LinkedIn",
     href: "https://www.linkedin.com/in/koukyo/",
     linkTitle: `${SITE.title} on LinkedIn`,
