@@ -31,6 +31,12 @@ export const FRIENDS: Friend[] = [
     avatar: "https://blog.gankudadiz.com/avatar/avatar-128x128.jpg",
     desc: "记录coding与生活。<127.0.0.1 is where the heart is>",
   },
+  {
+    name: "清羽飞扬",
+    href: "https://blog.liushen.fun/",
+    avatar: "https://blog.liushen.fun/info/avatar.ico",
+    desc: "柳影曳曳，清酒孤灯，扬笔撒墨，心境如霜",
+  },
 ];
 
 export const MY_CARD = {
