@@ -25,6 +25,12 @@ export const FRIENDS: Friend[] = [
     avatar: "https://rainzt.cn/favicon/xiaoai-avatar-192.png?v=20261028",
     desc: "物物而不物于物，念念而不念于念",
   },
+  {
+    name: "gankudadiz的个人小站",
+    href: "https://blog.gankudadiz.com/",
+    avatar: "https://blog.gankudadiz.com/avatar/avatar-128x128.jpg",
+    desc: "记录coding与生活。<127.0.0.1 is where the heart is>",
+  },
 ];
 
 export const MY_CARD = {
