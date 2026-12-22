@@ -169,6 +169,11 @@ export const MAP_LINES: MapLine[] = [
         kind: "方法",
         takeaway: "并发跑 Agent 时用 Backlog 接住零散念头，把注意力留给真正重要的事",
       },
+      {
+        slug: "browser-automation-for-agents",
+        kind: "方法",
+        takeaway: "把无 API、低风险的浏览器重复工作挑出来，用 Skill 交给 Agent",
+      },
     ],
   },
 ];
