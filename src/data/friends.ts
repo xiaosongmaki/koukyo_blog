@@ -37,6 +37,12 @@ export const FRIENDS: Friend[] = [
     avatar: "https://blog.liushen.fun/info/avatar.ico",
     desc: "柳影曳曳，清酒孤灯，扬笔撒墨，心境如霜",
   },
+  {
+    name: "旺东自留地",
+    href: "https://wang618.cn/",
+    avatar: "https://wang618.cn/logo.gif",
+    desc: "爱生活、爱摸鱼",
+  },
 ];
 
 export const MY_CARD = {
