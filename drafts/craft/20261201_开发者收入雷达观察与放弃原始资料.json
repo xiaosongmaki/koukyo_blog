@@ -1,0 +1,3822 @@
+{
+  "counts": {
+    "dropped": 28,
+    "observing": 9
+  },
+  "filter": "sites.status = relevant AND projects.stage IN (observing, dropped)",
+  "schema": "dev_income",
+  "projects": [
+    {
+      "logs": [
+        {
+          "id": 56,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "agentmarketplace.ai",
+          "to_stage": "research",
+          "created_at": "2026-11-17T02:17:56.701025+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 72,
+          "url": "",
+          "body": "没有运营痕迹",
+          "kind": "stage",
+          "hours": null,
+          "domain": "agentmarketplace.ai",
+          "to_stage": "dropped",
+          "created_at": "2026-11-17T03:13:58.022589+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://agentmarketplace.ai/for-creators",
+        "note": "",
+        "depth": 2,
+        "title": "Sell AI Agents - Publish and Monetize Your Agent",
+        "domain": "agentmarketplace.ai",
+        "status": "relevant",
+        "snippet": "Sell AI Agents - Publish and Monetize Your Agent\n\n# Sell AI agents and get paid \n\n Built a great AI agent? Publish it on the marketplace and keep about 80% of every sale. We handle discovery, billing, deployment, and trust signals, so you focus on building. This is the simplest way to monetize an AI agent. \n\n Straight answer: the 23 agents in the aisle today are built and maintained by us. Publishing your own is open: create an account, package your agent on your creator page, and it goes through the same review and security scan every listing here goes through. \n\nHow do you monetize an AI agent?\n\n To monetize an AI agent, publish it to a marketplace, set a price, and earn a revenue share on every sale. On AgentMarketplace, creators keep about 80% of each sale (roughly a 20% marketplace fee, the industry norm). The marketplace handles discovery, billing, one-click deployment, and trust signals like review and security scanning, so you build the agent and earn when teams deploy it. \n\n80%\n\nYou keep roughly 80% of every agent sale. We take about 20% to run the marketplace.\n\n1\n\nOne listing reaches every buyer browsing the aisle. No audience to build from scratch.\n\n Zero billing or deployment plumbing to build. We handle checkout, deploy, and payouts. \n\n## Publish, price, get paid\n\n01\n\n### Package your agent\n\nDescribe what your agent does, the tools it connects to, and the model it runs on. Submit it for review and security scanning so buyers can trust it.\n\n### Set your price\n\nNam",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "创作者保留约 80% 的每笔销售收入",
+        "found_via": "similar",
+        "ai_summary": "AgentMarketplace 是 AI Agent 市场，开发者上架并定价 Agent 后可从每笔销售中获得约 80% 分成。",
+        "ai_verdict": "likely",
+        "best_score": 0.88936776,
+        "created_at": "2026-11-03T00:00:16.084105+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-17T03:13:58.038108+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-21T00:00:22.765044+00:00",
+        "reviewed_at": "2026-11-17T03:13:58.038108+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-11-05T00:01:29.593835+00:00",
+        "support_count": 1
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "agentmarketplace.ai",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Sell AI Agents - Publish and Monetize Your Agent",
+        "stage": "dropped",
+        "domain": "agentmarketplace.ai",
+        "created_at": "2026-11-17T02:17:56.690219+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:13:58.019425+00:00",
+        "drop_reason": "没有运营痕迹",
+        "feasibility": "能做，但对方的网站比较新，目前不像有收益",
+        "payout_rate": "80%",
+        "payout_type": "市场分成",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:13:58.019425+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://agentmarketplace.ai/for-creators",
+          "score": 0.88936776,
+          "title": "Sell AI Agents - Publish and Monetize Your Agent",
+          "found_at": "2026-11-03T00:00:16.089055+00:00",
+          "from_ref": "findable.sh",
+          "from_kind": "site",
+          "to_domain": "agentmarketplace.ai",
+          "from_label": "For creators — sell once, settle three ways, keep 95% | Findable"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 18,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "aimarket24.pro",
+          "to_stage": "research",
+          "created_at": "2026-10-30T06:06:19.665964+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 34,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "aimarket24.pro",
+          "to_stage": "trial",
+          "created_at": "2026-10-30T07:45:11.202858+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        },
+        {
+          "id": 81,
+          "url": "",
+          "body": "没有客户痕迹，内容也很少",
+          "kind": "stage",
+          "hours": null,
+          "domain": "aimarket24.pro",
+          "to_stage": "dropped",
+          "created_at": "2026-11-17T03:22:51.123477+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "trial"
+        }
+      ],
+      "site": {
+        "url": "https://aimarket24.pro/sell-n8n-workflows",
+        "note": "",
+        "depth": 1,
+        "title": "Sell n8n Workflows and Automation Templates | AIMarket24",
+        "domain": "aimarket24.pro",
+        "status": "relevant",
+        "snippet": "Sell n8n Workflows and Automation Templates | AIMarket24\n\n# Sell n8n workflows\n\nIf a workflow already saves you time, another team with the same tools will pay to skip the broken middle. Selling it is mostly packaging: the JSON, the notes, and a price you can defend.\n\n## A workflow that is ready to sell\n\nThe buyer has to import it and change a handful of fields, not reverse-engineer your canvas. Export the JSON. Remove credentials so your keys are not in the file. Pin the n8n version you tested. List every community node. Write which credentials the buyer creates, and which fields they must edit: sheet IDs, mailbox labels, webhook URLs. Include one example input and the output you expect.\n\nAdd an error path. A workflow that stops with a red node and no note will be returned. Say what should happen when the model times out or the sheet is missing a column. If you assume n8n Cloud, say so. If you tested self-hosted, say the version. “Works on n8n” is not a version.\n\n## What buyers compare\n\nThey compare the job, the apps, and the hour they get back. A lead-enrichment workflow that writes a short summary into a CRM is easy to understand. A workflow that “does marketing” is not. Name the trigger, the AI step, and the place the result lands. Mention the model and whether the buyer needs their own key. Mention any paid app plan the nodes require, such as a CRM seat, without inventing a dollar figure you have not checked.\n\nThey also compare trust. On AIMarket24 the listing’s scope is",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "",
+        "found_via": "similar",
+        "ai_summary": "AIMarket24 提供 n8n 工作流上架销售的平台，创作者可将自动化模板包装成商品并向买家售卖。",
+        "ai_verdict": "likely",
+        "best_score": 0.94572246,
+        "created_at": "2026-10-28T04:09:03.51585+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-21T00:00:22.640308+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-02T00:00:17.984745+00:00",
+        "reviewed_at": "2026-11-17T03:22:51.138714+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-10-28T07:47:36.941665+00:00",
+        "support_count": 7
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "aimarket24.pro",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Sell n8n Workflows and Automation Templates | AIMarket24",
+        "stage": "dropped",
+        "domain": "aimarket24.pro",
+        "created_at": "2026-10-30T06:06:19.654896+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:22:51.119871+00:00",
+        "drop_reason": "没有客户痕迹，内容也很少",
+        "feasibility": "可以考虑",
+        "payout_rate": "85%",
+        "payout_type": "市场分成",
+        "requirements": "等待261030之后其正式上线",
+        "payout_method": "不清楚",
+        "payout_duration": "不清楚",
+        "stage_changed_at": "2026-11-17T03:22:51.119871+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://aimarket24.pro/sell-n8n-workflows",
+          "score": 0.87231755,
+          "title": "Sell n8n Workflows and Automation Templates | AIMarket24",
+          "found_at": "2026-10-28T04:09:03.519184+00:00",
+          "from_ref": "try.direct",
+          "from_kind": "site",
+          "to_domain": "aimarket24.pro",
+          "from_label": "TryDirect Publish"
+        },
+        {
+          "url": "https://aimarket24.pro/sell-n8n-workflows",
+          "score": 0.94572246,
+          "title": "Sell n8n Workflows and Automation Templates | AIMarket24",
+          "found_at": "2026-11-18T00:00:30.509339+00:00",
+          "from_ref": "flowmarket.pro",
+          "from_kind": "site",
+          "to_domain": "aimarket24.pro",
+          "from_label": "Sell n8n Workflows & Automations | FlowMarket Marketplace"
+        },
+        {
+          "url": "https://aimarket24.pro/n8n-workflow-templates",
+          "score": 0.94539595,
+          "title": "n8n Workflow Templates: Buy and Sell n8n Workflows | AIMarket24",
+          "found_at": "2026-11-18T00:00:32.507306+00:00",
+          "from_ref": "thenocodemarketplace.com",
+          "from_kind": "site",
+          "to_domain": "aimarket24.pro",
+          "from_label": "n8n Workflows Marketplace - Buy & Sell n8n Workflows | Automation Workflows"
+        },
+        {
+          "url": "https://aimarket24.pro/sell-n8n-workflows",
+          "score": 0.93495893,
+          "title": "Sell n8n Workflows and Automation Templates | AIMarket24",
+          "found_at": "2026-11-19T00:00:19.046096+00:00",
+          "from_ref": "n8nhub.work",
+          "from_kind": "site",
+          "to_domain": "aimarket24.pro",
+          "from_label": "n8nhub.work — Buy & Sell n8n Automation Workflows | Earn from n8n"
+        },
+        {
+          "url": "https://aimarket24.pro/sell-n8n-workflows",
+          "score": 0.939939,
+          "title": "Sell n8n Workflows and Automation Templates | AIMarket24",
+          "found_at": "2026-11-19T00:00:21.103008+00:00",
+          "from_ref": "n8nmarkets.com",
+          "from_kind": "site",
+          "to_domain": "aimarket24.pro",
+          "from_label": "Buy n8n Workflows From Verified Automation Builders"
+        },
+        {
+          "url": "https://aimarket24.pro/sell-ai-prompts",
+          "score": 0.906095,
+          "title": "Sell Prompts and ChatGPT Prompts Online | AIMarket24",
+          "found_at": "2026-11-19T00:00:24.568432+00:00",
+          "from_ref": "promptvm.ai",
+          "from_kind": "site",
+          "to_domain": "aimarket24.pro",
+          "from_label": "Sell your prompts on PromptVM — Earn from your AI expertise"
+        },
+        {
+          "url": "https://aimarket24.pro/sell-ai-agents",
+          "score": 0.92692304,
+          "title": "Sell AI Agents Online: Free Listing, Commission Only on Sales | AIMarket24",
+          "found_at": "2026-11-21T00:00:22.644677+00:00",
+          "from_ref": "agentmarketplace.ai",
+          "from_kind": "site",
+          "to_domain": "aimarket24.pro",
+          "from_label": "Sell AI Agents - Publish and Monetize Your Agent"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 11,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "buildwithhq.com",
+          "to_stage": "research",
+          "created_at": "2026-10-30T06:02:41.528699+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 40,
+          "url": "",
+          "body": "还没上线，需要观察一段时间",
+          "kind": "stage",
+          "hours": null,
+          "domain": "buildwithhq.com",
+          "to_stage": "dropped",
+          "created_at": "2026-10-30T08:03:14.497178+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://buildwithhq.com/solutions-template-sellers.html",
+        "note": "",
+        "depth": 1,
+        "title": "For template sellers — turn a solved vertical into a product",
+        "domain": "buildwithhq.com",
+        "status": "relevant",
+        "snippet": "For template sellers — turn a solved vertical into a product\n\n# You solved it once. Sell it a hundred times.\n\nIf you have built something that works well for one industry, you have almost certainly built something a hundred companies need. The marketplace turns that from a codebase you cannot reuse into a product with versions, pricing, and payouts.\n\n## What usually brings people here\n\nConsultants and specialists accumulate solved problems. The scheduling logic that handles the awkward case. The import wizard that actually validates. The reporting page a whole industry has asked for. All of it trapped in one client's project.\n\n### What publishing looks like\n\nPrepare the artifact, create a product, attach one or more offers with pricing, and publish. Buyers see the version history, the author, and the certification status. Checkout, entitlement, and installation are handled by the platform, and revenue is paid out through Stripe Connect.\n\n#### Four things you can sell\n\nBlueprints, feature templates, appliance endpoints, and AI harness packs — or a bundle combining them.\n\n#### Versions without abandonment\n\nPublish a new version without breaking existing buyers, who keep the version they purchased.\n\n#### Certification status\n\nPartner and certified statuses are visible to buyers, so quality is signalled rather than claimed.\n\n#### Payouts handled\n\nStripe Connect handles collection, payouts, and the compliance around them.\n\n#### Start from client work\n\nThe fastest first product is",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "",
+        "found_via": "similar",
+        "ai_summary": "BuildwithHQ 提供模板与开发者产品市场，创作者可发布蓝图、功能模板等商品，并通过 Stripe Connect 获得销售收入。",
+        "ai_verdict": "likely",
+        "best_score": 0.90488255,
+        "created_at": "2026-10-28T04:09:03.308221+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-01T00:00:18.20576+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-01T00:00:13.948612+00:00",
+        "reviewed_at": "2026-10-28T06:11:09.728045+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-10-28T04:10:08.414333+00:00",
+        "support_count": 2
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "buildwithhq.com",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "For template sellers — turn a solved vertical into a product",
+        "stage": "dropped",
+        "domain": "buildwithhq.com",
+        "created_at": "2026-10-30T06:02:41.516408+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-10-30T08:03:14.49332+00:00",
+        "drop_reason": "还没上线，需要观察一段时间",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "还没上线，需要观察一段时间",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-10-30T08:03:14.49332+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://buildwithhq.com/solutions-template-sellers.html",
+          "score": 0.88403976,
+          "title": "For template sellers — turn a solved vertical into a product",
+          "found_at": "2026-10-28T04:09:03.311471+00:00",
+          "from_ref": "try.direct",
+          "from_kind": "site",
+          "to_domain": "buildwithhq.com",
+          "from_label": "TryDirect Publish"
+        },
+        {
+          "url": "https://buildwithhq.com/solutions-template-sellers.html",
+          "score": 0.90488255,
+          "title": "For template sellers — turn a solved vertical into a product",
+          "found_at": "2026-11-01T00:00:18.210667+00:00",
+          "from_ref": "sellramp.com",
+          "from_kind": "site",
+          "to_domain": "buildwithhq.com",
+          "from_label": "SellRamp: sell SaaS templates and boilerplates, keep 90% | SellRamp"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 42,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "code.market",
+          "to_stage": "research",
+          "created_at": "2026-11-17T02:13:59.524747+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 58,
+          "url": "",
+          "body": "半成品网站",
+          "kind": "stage",
+          "hours": null,
+          "domain": "code.market",
+          "to_stage": "dropped",
+          "created_at": "2026-11-17T02:58:37.428813+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://code.market/page/start-selling-as-author",
+        "note": "",
+        "depth": 2,
+        "title": "Start Selling as Author | Code Market",
+        "domain": "code.market",
+        "status": "relevant",
+        "snippet": "Start Selling as Author | Code Market\n\nGreetings, fellow visionaries and digital enthusiasts. I'm Alex Ign, and today I'm going to impart some wisdom on mastering the digital realm, specifically through code.market. In our fast-paced world where technology reigns supreme, it's paramount to choose a platform that not only showcases your genius but also rewards it adequately. Let's dive into why code.market is the best code marketplace and how you can capitalize on its features to sell your code effectively.\n\n## code.market best code marketplace, from developers to developers\n\ncode.market, in my expert opinion, is more than just a marketplace; it's a launchpad for digital brilliance. What makes it the best? Well, for starters, its commission structure is designed to maximize your profits – offering up to 70% per sale. And for those of you who've already made a name for yourselves on platforms like Envato, code.market has a special deal: they'll match or beat your current commission rate. Now that's what we call a smart business move.\n\nBut it's not all about the money. code.market excels in empowering authors. They provide a suite of tools and services, like an AI assistant for SEO optimization, ensuring your products don't just exist but stand out. And for those of you riding the crypto wave, they're working on implementing cryptocurrency transactions – forward-thinking.\n\n## How to Sell Code at code.market\n\nThe code.market Method Selling code on Code Market is like engineering",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "每笔销售最高 70%",
+        "found_via": "similar",
+        "ai_summary": "Code Market 是代码产品市场，开发者可作为作者上架代码并按销售获得收入。",
+        "ai_verdict": "likely",
+        "best_score": 0.9196751,
+        "created_at": "2026-11-02T00:00:12.606459+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-17T02:09:42.54039+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-18T00:00:19.523422+00:00",
+        "reviewed_at": "2026-11-17T02:09:42.54039+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-11-02T00:00:28.855939+00:00",
+        "support_count": 2
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "code.market",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Start Selling as Author | Code Market",
+        "stage": "dropped",
+        "domain": "code.market",
+        "created_at": "2026-11-17T02:13:59.512722+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T02:58:37.425027+00:00",
+        "drop_reason": "半成品网站",
+        "feasibility": "半成品网站",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T02:58:37.425027+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://code.market/page/start-selling-as-author",
+          "score": 0.90416855,
+          "title": "Start Selling as Author | Code Market",
+          "found_at": "2026-11-02T00:00:12.618089+00:00",
+          "from_ref": "mkkt.link",
+          "from_kind": "site",
+          "to_domain": "code.market",
+          "from_label": "Sell Coding Templates Online | MKKT"
+        },
+        {
+          "url": "https://code.market/product/ai-tools-for-creative-strategy-and-production",
+          "score": 0.9196751,
+          "title": "AI tools for creative, strategy and production | Code Market",
+          "found_at": "2026-11-02T00:00:16.569028+00:00",
+          "from_ref": "item.com",
+          "from_kind": "site",
+          "to_domain": "code.market",
+          "from_label": "Item Marketplace"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 5,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "createos.sh",
+          "to_stage": "research",
+          "created_at": "2026-10-29T08:56:25.168205+00:00",
+          "created_by": "pheliazhang",
+          "from_stage": null
+        },
+        {
+          "id": 6,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "createos.sh",
+          "to_stage": "trial",
+          "created_at": "2026-10-29T08:57:50.973273+00:00",
+          "created_by": "pheliazhang",
+          "from_stage": "research"
+        },
+        {
+          "id": 7,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "createos.sh",
+          "to_stage": "research",
+          "created_at": "2026-10-29T08:57:55.062247+00:00",
+          "created_by": "pheliazhang",
+          "from_stage": "trial"
+        },
+        {
+          "id": 9,
+          "url": "",
+          "body": "不做闭源项目",
+          "kind": "stage",
+          "hours": null,
+          "domain": "createos.sh",
+          "to_stage": "dropped",
+          "created_at": "2026-10-29T09:54:58.980395+00:00",
+          "created_by": "pheliazhang",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://createos.sh/docs/Build-Deploy/Templates-And-Apps/",
+        "note": "",
+        "depth": 1,
+        "title": "Template & Apps · Build & Deploy | CreateOS Docs",
+        "domain": "createos.sh",
+        "status": "relevant",
+        "snippet": "Template & Apps · Build & Deploy | CreateOS Docs\n\n# Template Marketplace\n\nThe CreateOS Template Marketplace is a comprehensive ecosystem where developers and enterprises can discover, deploy, and monetize production-ready templates. Browse through a curated collection of templates organized by user type (Developers, Enterprises), compute requirements (CPU, GPU), and specialized categories including AI/ML, Analytics, Authentication, Automation, Marketing, Blogs, CMS, Security, Observability, Database, Blockchain, Computing, and more.\n\n### Quick Deployment Process\n\n1. Browse and Select: Explore the marketplace to find a template that matches your requirements\n2. Deploy Now: Click the \"Deploy Now\" button on your chosen template\n3. GitHub Integration: Connect your GitHub account to automatically fork the project to your repository\n4. Credit Transaction: Complete the deployment using the credits required (pricing set by template contributors)\n5. Access Your Deployment: View and manage your deployed project in the \"My Deployments\" dashboard\n\n## Managing Your Template Deployments\n\nOnce deployed, your template becomes a fully manageable project within your \"My Deployments\" folder. Each project card provides access to:\n\n- Complete CI/CD pipeline management\n- Build customization and extension capabilities\n- Full development environment access\n- Deployment configuration controls\n\n## AI Playground Integration\n\nTransform your deployed templates into interactive development environments wi",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "",
+        "found_via": "similar",
+        "ai_summary": "CreateOS 提供模板市场，贡献者可以自行设定模板价格，用户部署时以积分支付，从而让模板贡献者变现。",
+        "ai_verdict": "likely",
+        "best_score": 0.94340754,
+        "created_at": "2026-10-28T04:09:05.789348+00:00",
+        "created_by": null,
+        "updated_at": "2026-10-28T12:59:39.967572+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-10-29T00:00:19.209579+00:00",
+        "reviewed_at": "2026-10-28T06:04:03.274964+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-10-28T04:09:45.542732+00:00",
+        "support_count": 2
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "createos.sh",
+          "username": "pheliazhang"
+        }
+      ],
+      "project": {
+        "name": "Template & Apps · Build & Deploy | CreateOS Docs",
+        "stage": "dropped",
+        "domain": "createos.sh",
+        "created_at": "2026-10-29T08:56:25.133154+00:00",
+        "created_by": "pheliazhang",
+        "updated_at": "2026-10-29T09:54:58.9754+00:00",
+        "drop_reason": "不做闭源项目",
+        "feasibility": "不能，暂不考虑花时间做闭源项目",
+        "payout_rate": "不清楚",
+        "payout_type": "模版分成",
+        "requirements": "需要有自己的闭源项目",
+        "payout_method": "不清楚",
+        "payout_duration": "",
+        "stage_changed_at": "2026-10-29T09:54:58.9754+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://createos.sh/docs/Build-Deploy/Templates-And-Apps/",
+          "score": 0.909736,
+          "title": "Template & Apps · Build & Deploy | CreateOS Docs",
+          "found_at": "2026-10-28T04:09:05.793342+00:00",
+          "from_ref": "nodeops.network",
+          "from_kind": "site",
+          "to_domain": "createos.sh",
+          "from_label": "CreateOS Builder Partner Program"
+        },
+        {
+          "url": "https://createos.sh/blogs/createos-ecosystem-three-layers",
+          "score": 0.94340754,
+          "title": "The CreateOS Ecosystem | CreateOS",
+          "found_at": "2026-10-28T12:59:39.971404+00:00",
+          "from_ref": "hashnode.dev",
+          "from_kind": "site",
+          "to_domain": "createos.sh",
+          "from_label": "CreateOS: The Single Intelligent Workspace"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 14,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "creatormarket-nu.vercel.app",
+          "to_stage": "research",
+          "created_at": "2026-10-30T06:04:41.081799+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 38,
+          "url": "",
+          "body": "vibe coding产物，市场已经死了",
+          "kind": "stage",
+          "hours": null,
+          "domain": "creatormarket-nu.vercel.app",
+          "to_stage": "dropped",
+          "created_at": "2026-10-30T07:54:23.563472+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://creatormarket-nu.vercel.app/sell-digital-products",
+        "note": "",
+        "depth": 1,
+        "title": "Sell Digital Products & Templates Online — CreatorMarket",
+        "domain": "creatormarket-nu.vercel.app",
+        "status": "relevant",
+        "snippet": "Sell Digital Products & Templates Online — CreatorMarket\n\n# Sell Digital Products, Templates & AI Prompt Packs\n\nTurn your work into income. List templates, UI kits, eBooks, presets and AI prompt packs on CreatorMarket — keep 90% of every sale, and reach buyers who are already looking.\n\n ✓ Free to list ✓ No monthly fee ✓ Keep 90% of every sale ✓ Verified sales stats \n\n## Why sell on CreatorMarket\n\nBuilt for creators who want to sell digital products online without giving away most of their earnings.\n\n### Keep 90% of every sale\n\nOnly a 10% platform fee. The rest is yours — settled straight to your account.\n\n### Verified sales & earnings\n\nYour numbers are proven, not claimed — buyers see real, verified stats on your products.\n\n### Best Seller badge\n\nHit 3+ sales and your product earns a Best Seller badge automatically.\n\n### Top Creators leaderboard\n\nTop sellers get featured on the homepage — free discovery for your store.\n\n### Privacy you control\n\nShow your verified earnings publicly, or hide them anytime with one click.\n\n### Secure payments\n\nSafe checkout by Cashfree, with server-side validation and protected data.\n\n## What you can sell\n\nIf it is digital and useful, it belongs here.\n\n Notion & Excel templates UI kits & design systems AI prompt packs eBooks & guides Lightroom & video presets Resume & CV templates Icon & font packs Social media content packs Spreadsheets & calculators Mini courses & worksheets \n\n## How selling works\n\n### Create your free account\n\nSign up with you",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "每笔销售收入的 90%",
+        "found_via": "similar",
+        "ai_summary": "CreatorMarket 是数字产品和模板市场，创作者上架产品后可保留每笔销售收入的 90%。",
+        "ai_verdict": "likely",
+        "best_score": 0.9268687,
+        "created_at": "2026-10-28T04:09:03.396371+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-18T00:00:15.45455+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-01T00:00:19.691748+00:00",
+        "reviewed_at": "2026-10-28T06:19:37.698558+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-10-28T04:19:03.014004+00:00",
+        "support_count": 3
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "creatormarket-nu.vercel.app",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Sell Digital Products & Templates Online — CreatorMarket",
+        "stage": "dropped",
+        "domain": "creatormarket-nu.vercel.app",
+        "created_at": "2026-10-30T06:04:41.070528+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-10-30T07:54:23.559349+00:00",
+        "drop_reason": "vibe coding产物，市场已经死了",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-10-30T07:54:23.559349+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://creatormarket-nu.vercel.app/sell-digital-products",
+          "score": 0.87368417,
+          "title": "Sell Digital Products & Templates Online — CreatorMarket",
+          "found_at": "2026-10-28T04:09:03.399624+00:00",
+          "from_ref": "try.direct",
+          "from_kind": "site",
+          "to_domain": "creatormarket-nu.vercel.app",
+          "from_label": "TryDirect Publish"
+        },
+        {
+          "url": "https://creatormarket-nu.vercel.app/sell-digital-products",
+          "score": 0.9268687,
+          "title": "Sell Digital Products & Templates Online — CreatorMarket",
+          "found_at": "2026-11-01T00:00:16.340956+00:00",
+          "from_ref": "prompt-vault-mu-tawny.vercel.app",
+          "from_kind": "site",
+          "to_domain": "creatormarket-nu.vercel.app",
+          "from_label": "Become a Creator — PromptVault"
+        },
+        {
+          "url": "https://creatormarket-nu.vercel.app/sell-digital-products",
+          "score": 0.9113706,
+          "title": "Sell Digital Products & Templates Online — CreatorMarket",
+          "found_at": "2026-11-18T00:00:15.471119+00:00",
+          "from_ref": "lovable.app",
+          "from_kind": "site",
+          "to_domain": "creatormarket-nu.vercel.app",
+          "from_label": "Turn your knowledge"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 55,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "entire.vc",
+          "to_stage": "research",
+          "created_at": "2026-11-17T02:17:39.904466+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 78,
+          "url": "",
+          "body": "没有运营痕迹",
+          "kind": "stage",
+          "hours": null,
+          "domain": "entire.vc",
+          "to_stage": "dropped",
+          "created_at": "2026-11-17T03:19:56.773657+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://entire.vc/mcpgate/creators/",
+        "note": "",
+        "depth": 2,
+        "title": "Get paid for your MCP tool — MCP Gate for creators",
+        "domain": "entire.vc",
+        "status": "relevant",
+        "snippet": "Get paid for your MCP tool — MCP Gate for creators\n\n# We bring the paying buyers. You bring the tool.\n\nList your already-working MCP tool or API. Buyers from our network call it, and you get paid as white fiat to your local bank — legally, no relocation.\n\nList my tool — get my first paying call\n\nNo upfront fee. We take a share only when buyers pay.\n\n## Two gaps. We close both.\n\nBuilding the tool is the easy part. Getting it in front of buyers — and getting paid where you live — is where most creators are stuck.\n\n### Get buyers.\n\nYou built the tool; what’s missing is paying demand. We put it in front of buyers who are already spending in our network — not “exposure”, real calls from real buyers.\n\n### Get the money home.\n\nThe hard part isn’t the code — it’s getting paid where you live. We settle to your local bank in white fiat, with a contract and invoice your bank accepts.\n\nSound familiar?\n\n> You shipped something good. The stars came. The income didn’t.\n\nRapidAPI lists you next to a thousand others. Stripe won’t onboard your country. A registry gives you “exposure”, not buyers.\n\nYou don’t need another marketplace — you need paying calls and a payout your bank accepts.\n\n## What you actually get\n\nNot a listing. Not exposure. Four things that turn a working tool into recurring income.\n\n### Paying buyers come to you.\n\nYour tool is placed in front of buyers already spending in our network — we bring the demand, not “exposure”.\n\n### Host, meter, bill — done for you.\n\nOne onboardin",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "",
+        "found_via": "similar",
+        "ai_summary": "MCP Gate 为 MCP 工具和 API 创作者引荐付费买家，并按成交收取分成，让创作者从工具调用中获利。",
+        "ai_verdict": "likely",
+        "best_score": 0.8898995,
+        "created_at": "2026-11-03T00:00:16.066646+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-17T03:19:56.79518+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-21T00:00:21.514216+00:00",
+        "reviewed_at": "2026-11-17T03:19:56.79518+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-11-05T00:01:29.590447+00:00",
+        "support_count": 1
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "entire.vc",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Get paid for your MCP tool — MCP Gate for creators",
+        "stage": "dropped",
+        "domain": "entire.vc",
+        "created_at": "2026-11-17T02:17:39.879967+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:19:56.76641+00:00",
+        "drop_reason": "没有运营痕迹",
+        "feasibility": "像是ai vibe出来的网站，暂时没有社交证明",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:19:56.76641+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://entire.vc/mcpgate/creators/",
+          "score": 0.8898995,
+          "title": "Get paid for your MCP tool — MCP Gate for creators",
+          "found_at": "2026-11-03T00:00:16.071905+00:00",
+          "from_ref": "findable.sh",
+          "from_kind": "site",
+          "to_domain": "entire.vc",
+          "from_label": "For creators — sell once, settle three ways, keep 95% | Findable"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 25,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "hanzo.ai",
+          "to_stage": "research",
+          "created_at": "2026-10-30T06:10:26.999204+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 75,
+          "url": "",
+          "body": "其要求拥有repo的所有权才能获利",
+          "kind": "stage",
+          "hours": null,
+          "domain": "hanzo.ai",
+          "to_stage": "dropped",
+          "created_at": "2026-11-17T03:17:37.330307+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://docs.hanzo.ai/docs/templates/kickbacks/",
+        "note": "模板 kickback：15% + 10%",
+        "depth": 0,
+        "title": "Hanzo Template Kickbacks",
+        "domain": "hanzo.ai",
+        "status": "relevant",
+        "snippet": "Proof of AI | Hanzo Docs\n\n# Proof of AI\n\nHow Hanzo verifies AI computation on-chain, how node operators get paid, and how the cloud pays the open-source developers it runs on.\n\nProof of AI (PoAI) is how Hanzo makes AI computation verifiable instead of asking you to trust a black box. It underpins two things:\n\n- Verifiable inference — a result anyone can re-check.\n- An open-source payout — a commitment that 25% of attributable cloud revenue flows back to the developers whose code the cloud runs.\n\nThis section documents what works today and what is on the roadmap. We label both, because verifiability is the entire point.\n\n## What PoAI proves, and how\n\nFloating-point AI is non-deterministic — the same model and input can yield slightly different numbers on different hardware. You cannot reach consensus on a number that changes every run. PoAI removes the non-determinism:\n\n- Integer-only inference. Models run in `int8` with `int32` accumulation, arithmetic right-shift scaling, saturating outputs, and frozen lookup tables instead of `exp()`/`rsqrt()`. The forward pass is bit-for-bit identical across CPU, Metal, CUDA, and AMD.\n- Verification by recomputation. The integer transformer is a registered EVM precompile at `0x0300...0003`. Every validator re-runs the identical computation during block execution; a mismatched output is rejected. No committee, no trusted hardware, no proof to forge.\n\n### Live today\n\n- A deterministic `int8` transformer (`gemm_i8` keystone) implemented byte-",
+        "ai_model": "",
+        "ai_payout": "",
+        "found_via": "seed",
+        "ai_summary": "",
+        "ai_verdict": null,
+        "best_score": 0.9390678,
+        "created_at": "2026-10-28T03:35:53.416657+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-17T03:17:37.346177+00:00",
+        "ai_category": "",
+        "expanded_at": "2026-10-28T04:09:02.278951+00:00",
+        "reviewed_at": "2026-11-17T03:17:37.346177+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": null,
+        "support_count": 1
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "hanzo.ai",
+          "username": "pheliazhang"
+        }
+      ],
+      "project": {
+        "name": "Hanzo Template Kickbacks",
+        "stage": "dropped",
+        "domain": "hanzo.ai",
+        "created_at": "2026-10-30T06:10:26.988401+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:17:37.326592+00:00",
+        "drop_reason": "其要求拥有repo的所有权才能获利",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:17:37.326592+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://docs.hanzo.ai/docs/proof-of-ai/",
+          "score": 0.9390678,
+          "title": "Proof of AI | Hanzo Docs",
+          "found_at": "2026-11-03T00:00:22.376703+00:00",
+          "from_ref": "hanzo.blog",
+          "from_kind": "site",
+          "to_domain": "hanzo.ai",
+          "from_label": "Proof of AI: An Open-Source Cloud That Pays the Developers It Runs On - Hanzo Blog"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 20,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "hanzo.blog",
+          "to_stage": "research",
+          "created_at": "2026-10-30T06:07:18.727502+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 33,
+          "url": "",
+          "body": "其分配给实际被运行的开源软件的开发者，我们难以参与",
+          "kind": "stage",
+          "hours": null,
+          "domain": "hanzo.blog",
+          "to_stage": "dropped",
+          "created_at": "2026-10-30T07:42:04.020187+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://hanzo.blog/proof-of-ai/",
+        "note": "",
+        "depth": 1,
+        "title": "Proof of AI: An Open-Source Cloud That Pays the Developers It Runs On - Hanzo Blog",
+        "domain": "hanzo.blog",
+        "status": "relevant",
+        "snippet": "Proof of AI: An Open-Source Cloud That Pays the Developers It Runs On - Hanzo Blog\n\n# Proof of AI: An Open-Source Cloud That Pays the Developers It Runs On\n\nHanzo Cloud is built on Proof of AI — deterministic inference any validator can re-verify on-chain — and on a commitment that 25% of what the cloud earns flows back to the open-source developers whose code it runs.\n\nHanzo AI\n\nAI Research Lab\n\nOn this page\n\nTwo hard problems sit underneath every \"decentralized AI\" pitch, and most projects wave at both.\n\nThe first: how do you trust a result you didn't compute? If a remote machine says \"the model output X,\" how do you know it ran the model at all — not a cheaper one, not garbage, not a cached lie?\n\nThe second is quieter and, we think, more important: the entire AI stack is built on open source that almost nobody pays for. Your inference server, your tokenizer, your vector index, your crypto library — written by people who see none of the revenue their code generates.\n\nProof of AI (PoAI) is our answer to the first. Our payout commitment is our answer to the second. This post is an honest account of what is live today, what is wired but dormant, and what is still roadmap. We will be explicit about which is which — because the whole point is verifiability.\n\n## What Proof of AI actually proves\n\nAI computation is famously hard to verify because floating-point math is non-deterministic: the same model, same input, same GPU can produce slightly different numbers depending on operat",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "Hanzo Cloud 收入的 25% 回馈给其运行所依赖的开源开发者",
+        "found_via": "similar",
+        "ai_summary": "Hanzo 官方博客介绍 Hanzo Cloud 的开源作者分成承诺，开发者可因代码被云平台使用而分享收入。",
+        "ai_verdict": "likely",
+        "best_score": 0.8693565,
+        "created_at": "2026-10-28T04:09:02.09812+00:00",
+        "created_by": null,
+        "updated_at": "2026-10-28T12:03:51.05952+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-03T00:00:22.478384+00:00",
+        "reviewed_at": "2026-10-28T12:03:51.05952+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-10-28T07:47:56.670983+00:00",
+        "support_count": 1
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "hanzo.blog",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Proof of AI: An Open-Source Cloud That Pays the Developers It Runs On - Hanzo Blog",
+        "stage": "dropped",
+        "domain": "hanzo.blog",
+        "created_at": "2026-10-30T06:07:18.717273+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-10-30T07:42:04.015787+00:00",
+        "drop_reason": "其分配给实际被运行的开源软件的开发者，我们难以参与",
+        "feasibility": "其分配给实际被运行的开源软件的开发者，我们难以参与",
+        "payout_rate": "25%",
+        "payout_type": "市场分成",
+        "requirements": "",
+        "payout_method": "早期credit之后加密货币",
+        "payout_duration": "",
+        "stage_changed_at": "2026-10-30T07:42:04.015787+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://hanzo.blog/proof-of-ai/",
+          "score": 0.8693565,
+          "title": "Proof of AI: An Open-Source Cloud That Pays the Developers It Runs On - Hanzo Blog",
+          "found_at": "2026-10-28T04:09:02.112968+00:00",
+          "from_ref": "hanzo.ai",
+          "from_kind": "site",
+          "to_domain": "hanzo.blog",
+          "from_label": "Hanzo Template Kickbacks"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 17,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "item.com",
+          "to_stage": "research",
+          "created_at": "2026-10-30T06:05:35.082001+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 35,
+          "url": "",
+          "body": "太粗糙了，网站像是完全vibecoding出来的，应该没什么价值",
+          "kind": "stage",
+          "hours": null,
+          "domain": "item.com",
+          "to_stage": "dropped",
+          "created_at": "2026-10-30T07:46:44.550946+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://marketplace-staging.item.com/publisher",
+        "note": "",
+        "depth": 1,
+        "title": "Item Marketplace",
+        "domain": "item.com",
+        "status": "relevant",
+        "snippet": "Item Marketplace\n\n# Publish Your AI Products\n\nBuild your AI products. Let the marketplace bring you customers.\n\n### How it works\n\nFrom creation to earning — your publishing journey\n\nBuild AI agents or submit SaaS/App/RaaS products\n\nUnder Review\n\nQuality review in 1-3 business days",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "",
+        "found_via": "similar",
+        "ai_summary": "Item Marketplace 面向 AI 产品发布者，提供产品审核与市场曝光，开发者可发布产品并从中获利。",
+        "ai_verdict": "likely",
+        "best_score": 0.87332237,
+        "created_at": "2026-10-28T04:09:03.458989+00:00",
+        "created_by": null,
+        "updated_at": "2026-10-28T12:14:11.409651+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-02T00:00:16.635411+00:00",
+        "reviewed_at": "2026-10-28T12:14:11.409651+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-10-28T07:47:36.893604+00:00",
+        "support_count": 1
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "item.com",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Item Marketplace",
+        "stage": "dropped",
+        "domain": "item.com",
+        "created_at": "2026-10-30T06:05:35.070881+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-10-30T07:46:44.547329+00:00",
+        "drop_reason": "太粗糙了，网站像是完全vibecoding出来的，应该没什么价值",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-10-30T07:46:44.547329+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://marketplace-staging.item.com/publisher",
+          "score": 0.87332237,
+          "title": "Item Marketplace",
+          "found_at": "2026-10-28T04:09:03.463274+00:00",
+          "from_ref": "try.direct",
+          "from_kind": "site",
+          "to_domain": "item.com",
+          "from_label": "TryDirect Publish"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 57,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "licensable.app",
+          "to_stage": "research",
+          "created_at": "2026-11-17T02:18:07.998258+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 73,
+          "url": "",
+          "body": "vibe产物，无价值",
+          "kind": "stage",
+          "hours": null,
+          "domain": "licensable.app",
+          "to_stage": "dropped",
+          "created_at": "2026-11-17T03:14:17.382268+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://www.licensable.app/list-ip",
+        "note": "",
+        "depth": 2,
+        "title": "Licensable - License Any IP Instantly",
+        "domain": "licensable.app",
+        "status": "relevant",
+        "snippet": "Licensable - License Any IP Instantly\n\n# Your Work. Your Rights. Your Revenue.\n\nList your intellectual property once. Earn licensing revenue forever.\n\nYou keep 95% of all licensing fees. We handle everything else.\n\nList Your First IP See How It Works\n\n95% You Keep\n\nInstant Settlement\n\n## What Can You License?\n\nAll types of intellectual property, protected automatically\n\n### Copyright\n\n- • Text & articles\n- • Code & software\n- • Music & audio\n- • Art & illustrations\n- • Photography\n- • Video content\n\n### Patents\n\n- • Inventions\n- • Processes\n- • Methods\n- • Designs\n- • Formulas\n- • Technical solutions\n\n### Trademarks\n\n- • Brand names\n- • Logos\n- • Slogans\n- • Product names\n- • Service marks\n- • Trade dress\n\n### Spatial Rights\n\n- • Building surfaces\n- • AR display zones\n- • Digital real estate\n- • Location-based content\n- • 3D spaces\n\n### Biometric Rights\n\n- • Your likeness\n- • Voice\n- • Face\n- • Gestures\n- • Performance style\n\n### Data Rights\n\n- • Datasets\n- • Databases\n- • Training data\n- • Research data\n- • User data\n\n### Upload Your IP\n\nUpload your work or register your IP. We create a cryptographic fingerprint and blockchain record. Takes 2 minutes.\n\n2\n\n### Set Your Terms\n\nChoose your licensing terms: commercial use, attribution requirements, territories, duration. Or use our smart templates.\n\n3\n\n### Get Discovered\n\nYour IP is now searchable and licensable globally. Licensees find you, platforms integrate you, AI companies pay you.\n\n4\n\n### Earn Revenue\n\nEvery time someone",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "创作者保留 95% 的许可费用",
+        "found_via": "similar",
+        "ai_summary": "Licensable 是知识产权许可平台，开发者可上架代码等作品并从许可交易中获得收入。",
+        "ai_verdict": "likely",
+        "best_score": 0.884846,
+        "created_at": "2026-11-03T00:00:16.249323+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-17T03:14:17.401406+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-22T00:00:15.897031+00:00",
+        "reviewed_at": "2026-11-17T03:14:17.401406+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-11-05T00:01:38.442955+00:00",
+        "support_count": 1
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "licensable.app",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Licensable - License Any IP Instantly",
+        "stage": "dropped",
+        "domain": "licensable.app",
+        "created_at": "2026-11-17T02:18:07.988625+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:14:17.378822+00:00",
+        "drop_reason": "vibe产物，无价值",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:14:17.378822+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://www.licensable.app/list-ip",
+          "score": 0.884846,
+          "title": "Licensable - License Any IP Instantly",
+          "found_at": "2026-11-03T00:00:16.259124+00:00",
+          "from_ref": "findable.sh",
+          "from_kind": "site",
+          "to_domain": "licensable.app",
+          "from_label": "For creators — sell once, settle three ways, keep 95% | Findable"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 41,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "lovable.app",
+          "to_stage": "research",
+          "created_at": "2026-11-17T02:12:59.486584+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 59,
+          "url": "",
+          "body": "creator数据造假",
+          "kind": "stage",
+          "hours": null,
+          "domain": "lovable.app",
+          "to_stage": "dropped",
+          "created_at": "2026-11-17T03:01:01.622544+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://skill-blossom-market.lovable.app/sell",
+        "note": "",
+        "depth": 2,
+        "title": "Turn your knowledge",
+        "domain": "lovable.app",
+        "status": "relevant",
+        "snippet": "DigitalVault\n\nMarketplace Categories Creators Bundles Pricing Blog\n\nSell Products Browse\n\nFor creators & experts\n\n# Turn your knowledge\n\ninto income.\n\nJoin 5,000+ creators selling templates, prompts, guides and tools on DigitalVault.\n\nOpen my storefront See what sells\n\n## Why sell on DigitalVault\n\n### Sell globally\n\nReach buyers in 120+ countries from day one.\n\n### Instant delivery\n\nWe host your files and deliver them automatically.\n\n### Passive income\n\nBuild a catalog that earns while you sleep.\n\n### Build an audience\n\nGrow followers and email subscribers natively.\n\n### Powerful analytics\n\nTrack sales, revenue and conversion rates.\n\n### Easy uploads\n\nDrag, drop, publish. AI helps with copy and SEO.\n\n## How it works\n\n01\n\n### Create your storefront\n\nSign up, add your bio and profile photo.\n\n02\n\n### Upload your products\n\nUse our AI tools to generate titles, descriptions and tags.\n\n03\n\n### Get paid\n\nReceive payouts to your bank or PayPal. Keep up to 95%.\n\n## Apply to sell\n\nIt takes ~2 minutes. We'll review and reply within 24 hours.\n\nYour name\n\nEmail\n\nBusiness name\n\nWebsite\n\nPrimary category\n\nSocial link\n\nTell us about your products\n\nI agree to the seller guidelines and terms of service.Submit application\n\nFree to join\n\nKeep up to 95%\n\nMonthly payouts\n\nCancel anytime\n\nDigitalVault\n\nThe modern marketplace for digital products. Buy, sell and discover templates, prompts, and guides from creators worldwide.\n\nsocial social social\n\n#### Marketplace\n\n- Browse all\n- Categories\n- Bundles",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "卖家最高保留 95%；前 50 位创作者前 3 个月拿 90%（平台抽成 10%）",
+        "found_via": "similar",
+        "ai_summary": "页面展示的是 DigitalVault 数字产品市集，创作者可出售模板、提示词等产品并按销售获得收入。",
+        "ai_verdict": "likely",
+        "best_score": 0.92544556,
+        "created_at": "2026-11-01T00:00:16.364349+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-22T00:00:15.011041+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-18T00:00:15.640377+00:00",
+        "reviewed_at": "2026-11-17T02:09:32.074015+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-11-01T00:00:37.977992+00:00",
+        "support_count": 6
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "lovable.app",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Turn your knowledge",
+        "stage": "dropped",
+        "domain": "lovable.app",
+        "created_at": "2026-11-17T02:12:59.475127+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:01:01.61701+00:00",
+        "drop_reason": "creator数据造假",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:01:01.61701+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://skill-blossom-market.lovable.app/sell",
+          "score": 0.92544556,
+          "title": "Turn your knowledge",
+          "found_at": "2026-11-01T00:00:16.368538+00:00",
+          "from_ref": "prompt-vault-mu-tawny.vercel.app",
+          "from_kind": "site",
+          "to_domain": "lovable.app",
+          "from_label": "Become a Creator — PromptVault"
+        },
+        {
+          "url": "https://idea-spark-success-ai.lovable.app/startup-idea/saas-boilerplate-starter",
+          "score": 0.9047283,
+          "title": "SaaS Boilerplate & Starter Kit",
+          "found_at": "2026-11-01T00:00:18.222699+00:00",
+          "from_ref": "sellramp.com",
+          "from_kind": "site",
+          "to_domain": "lovable.app",
+          "from_label": "SellRamp: sell SaaS templates and boilerplates, keep 90% | SellRamp"
+        },
+        {
+          "url": "https://idea-spark-success-ai.lovable.app/startup-idea/digital-product-storefront-creators",
+          "score": 0.9189715,
+          "title": "Digital Product Storefront for Creators",
+          "found_at": "2026-11-01T00:00:19.509914+00:00",
+          "from_ref": "creatormarket-nu.vercel.app",
+          "from_kind": "site",
+          "to_domain": "lovable.app",
+          "from_label": "Sell Digital Products & Templates Online — CreatorMarket"
+        },
+        {
+          "url": "https://idea-spark-success-ai.lovable.app/startup-idea/creator-tipping-micropayment",
+          "score": 0.88355994,
+          "title": "Creator Micropayment & Tipping Platform",
+          "found_at": "2026-11-03T00:00:16.296267+00:00",
+          "from_ref": "findable.sh",
+          "from_kind": "site",
+          "to_domain": "lovable.app",
+          "from_label": "For creators — sell once, settle three ways, keep 95% | Findable"
+        },
+        {
+          "url": "https://promptitplmarketplace.lovable.app/how-it-works",
+          "score": 0.9059947,
+          "title": "How Prompt_it Works",
+          "found_at": "2026-11-19T00:00:24.588718+00:00",
+          "from_ref": "promptvm.ai",
+          "from_kind": "site",
+          "to_domain": "lovable.app",
+          "from_label": "Sell your prompts on PromptVM — Earn from your AI expertise"
+        },
+        {
+          "url": "https://idea-spark-success-ai.lovable.app/startup-idea/blockchain-intellectual-property",
+          "score": 0.90694845,
+          "title": "Blockchain IP Protection Platform",
+          "found_at": "2026-11-22T00:00:15.032316+00:00",
+          "from_ref": "licensable.app",
+          "from_kind": "site",
+          "to_domain": "lovable.app",
+          "from_label": "Licensable - License Any IP Instantly"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 16,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "mkkt.link",
+          "to_stage": "research",
+          "created_at": "2026-10-30T06:05:19.883505+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 37,
+          "url": "",
+          "body": "需要有自己的收入管道，不提供市场",
+          "kind": "stage",
+          "hours": null,
+          "domain": "mkkt.link",
+          "to_stage": "dropped",
+          "created_at": "2026-10-30T07:53:31.279047+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://www.mkkt.link/sell/coding-templates",
+        "note": "",
+        "depth": 1,
+        "title": "Sell Coding Templates Online | MKKT",
+        "domain": "mkkt.link",
+        "status": "relevant",
+        "snippet": "Sell Coding Templates Online | MKKT\n\n# Sell coding templates online and get paid for the boilerplate.\n\nYou solved the setup once. Sell it so other developers don’t have to. Package the starter kit, put a price on it, and share one link. The page and the checkout come with it.\n\n## From what you know to your first sale.\n\n1. 1\n\n### Ship a clean starter\n\nStrip your project to a working, generic starter, write a README a stranger can follow, and clone it into a fresh folder to confirm it runs from scratch. A kit that boots on the first try sells itself.\n\n- A clean repo or zip with a real README\n- Setup steps that actually run start to finish\n- A license that says what buyers can and can’t do\n- A live demo or screenshots of it running\n2. 2\n\n### Price by time saved\n\nA single polished component or template sells for $29; a full SaaS boilerplate with auth and payments sits near $79; a pro starter with lifetime updates goes $199. Developers happily pay to skip a week of plumbing.\n\nComponent / template\n\n$29\n\nOne polished, drop-in starter\n\nSaaS boilerplate\n\n$79\n\nAuth, payments, and a dashboard wired up\n\nPro starter + updates\n\n$199\n\nThe full kit with lifetime updates\n3. 3\n\n### Sell where developers hang out\n\nDev templates move on X, Indie Hackers, r/webdev and r/SaaS, dev.to, and the occasional Show HN. A live demo link and a short build-in-public thread outperform any static landing page.\n4. 4\n\n### Let MKKT handle the store\n\nUpload the zip with your README, list the stack and what the ki",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "",
+        "found_via": "similar",
+        "ai_summary": "MKKT 提供 coding 模板销售店铺和结账工具，开发者可上架模板并通过销售获得收入。",
+        "ai_verdict": "likely",
+        "best_score": 0.9048817,
+        "created_at": "2026-10-28T04:09:03.442635+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-20T00:00:21.601468+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-02T00:00:12.891329+00:00",
+        "reviewed_at": "2026-10-28T12:13:45.438129+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-10-28T07:47:36.8821+00:00",
+        "support_count": 3
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "mkkt.link",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Sell Coding Templates Online | MKKT",
+        "stage": "dropped",
+        "domain": "mkkt.link",
+        "created_at": "2026-10-30T06:05:19.844722+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-10-30T07:53:31.274692+00:00",
+        "drop_reason": "需要有自己的收入管道，不提供市场",
+        "feasibility": "",
+        "payout_rate": "90%",
+        "payout_type": "市场分成",
+        "requirements": "需要有自己的收入管道，不提供市场",
+        "payout_method": "",
+        "payout_duration": "永久",
+        "stage_changed_at": "2026-10-30T07:53:31.274692+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://www.mkkt.link/sell/coding-templates",
+          "score": 0.8733269,
+          "title": "Sell Coding Templates Online | MKKT",
+          "found_at": "2026-10-28T04:09:03.450243+00:00",
+          "from_ref": "try.direct",
+          "from_kind": "site",
+          "to_domain": "mkkt.link",
+          "from_label": "TryDirect Publish"
+        },
+        {
+          "url": "https://www.mkkt.link/sell/coding-templates",
+          "score": 0.9006594,
+          "title": "Sell Coding Templates Online | MKKT",
+          "found_at": "2026-11-01T00:00:13.284269+00:00",
+          "from_ref": "buildwithhq.com",
+          "from_kind": "site",
+          "to_domain": "mkkt.link",
+          "from_label": "For template sellers — turn a solved vertical into a product"
+        },
+        {
+          "url": "https://www.mkkt.link/sell/coding-templates",
+          "score": 0.9048817,
+          "title": "Sell Coding Templates Online | MKKT",
+          "found_at": "2026-11-20T00:00:21.606638+00:00",
+          "from_ref": "mkpm22.com",
+          "from_kind": "site",
+          "to_domain": "mkkt.link",
+          "from_label": "Sell Digital Products on MKPM22 | Global Marketplace for Templates & Tools"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 52,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "mkpm22.com",
+          "to_stage": "research",
+          "created_at": "2026-11-17T02:16:58.2812+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 69,
+          "url": "",
+          "body": "古早网站，没有价值",
+          "kind": "stage",
+          "hours": null,
+          "domain": "mkpm22.com",
+          "to_stage": "dropped",
+          "created_at": "2026-11-17T03:12:12.156148+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://mkpm22.com/sell-with-us",
+        "note": "",
+        "depth": 2,
+        "title": "Sell Digital Products on MKPM22 | Global Marketplace for Templates & Tools",
+        "domain": "mkpm22.com",
+        "status": "relevant",
+        "snippet": "Sell Digital Products on MKPM22 | Global Marketplace for Templates & Tools\n\n# Sell Your Project Management Products with MKPM22 \n\nJoin a curated marketplace for premium project management tools, templates, and digital products.\n\n#### ✅ Step 1 — Apply\n\nFill out our seller application form with details about your products.\n\n#### ✅ Step 2 — Review\n\nWe evaluate your digital assets to ensure quality and fit with MKPM22’s standards.\n\n#### ✅ Step 3 — Listing\n\nWe create a luxury-style listing page, complete with SEO, graphics, and formatting.\n\n#### ✅ Step 4 — Launch\n\nYour product goes live, and you start earning from every sale.\n\n \n\n# Ready to Sell with MKPM22? \n\nWe review each application individually. If your products align with our quality and brand, we will reach out with next steps.",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "",
+        "found_via": "similar",
+        "ai_summary": "项目管理数字产品市场允许创作者申请上架，并从每笔产品销售中赚钱。",
+        "ai_verdict": "likely",
+        "best_score": 0.9049742,
+        "created_at": "2026-11-02T00:00:12.527934+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-17T03:12:12.17194+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-20T00:00:21.952932+00:00",
+        "reviewed_at": "2026-11-17T03:12:12.17194+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-11-03T00:02:19.096511+00:00",
+        "support_count": 1
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "mkpm22.com",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Sell Digital Products on MKPM22 | Global Marketplace for Templates & Tools",
+        "stage": "dropped",
+        "domain": "mkpm22.com",
+        "created_at": "2026-11-17T02:16:58.270292+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:12:12.152626+00:00",
+        "drop_reason": "古早网站，没有价值",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:12:12.152626+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://mkpm22.com/sell-with-us",
+          "score": 0.9049742,
+          "title": "Sell Digital Products on MKPM22 | Global Marketplace for Templates & Tools",
+          "found_at": "2026-11-02T00:00:12.538648+00:00",
+          "from_ref": "mkkt.link",
+          "from_kind": "site",
+          "to_domain": "mkpm22.com",
+          "from_label": "Sell Coding Templates Online | MKKT"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 47,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "n8nhub.work",
+          "to_stage": "research",
+          "created_at": "2026-11-17T02:15:18.661048+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 64,
+          "url": "",
+          "body": "几乎没有在运营",
+          "kind": "stage",
+          "hours": null,
+          "domain": "n8nhub.work",
+          "to_stage": "dropped",
+          "created_at": "2026-11-17T03:06:20.650232+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://www.n8nhub.work/sell",
+        "note": "",
+        "depth": 2,
+        "title": "n8nhub.work — Buy & Sell n8n Automation Workflows | Earn from n8n",
+        "domain": "n8nhub.work",
+        "status": "relevant",
+        "snippet": "n8nhub.work — Buy & Sell n8n Automation Workflows | Earn from n8n\n\n# List your workflow\n\nUpload your .json export from n8n, set a price, and start earning 90% on every sale — paid via bank transfer at end of each month.\n\nWorkflow title e.g. AI lead qualifier → Notion CRM pipeline\n\nPrice (USD, min $15) 49\n\nCategory\n\nParallel paths\n\nTrigger chain\n\n🌐 Public\n\nOnly accessible via direct link\n\nWorkflow file (.json)\n\nClick to upload your n8n .json workflow file Export from n8n: three-dot menu → Download",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "每笔销售收入的 90%",
+        "found_via": "similar",
+        "ai_summary": "这是 n8n 工作流买卖平台，开发者上传并定价工作流，每笔销售可获得 90% 收入。",
+        "ai_verdict": "likely",
+        "best_score": 0.93737817,
+        "created_at": "2026-11-02T00:00:17.848127+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-18T00:00:32.673889+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-19T00:00:19.450637+00:00",
+        "reviewed_at": "2026-11-17T03:06:20.716648+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-11-02T00:00:36.520746+00:00",
+        "support_count": 3
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "n8nhub.work",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "n8nhub.work — Buy & Sell n8n Automation Workflows | Earn from n8n",
+        "stage": "dropped",
+        "domain": "n8nhub.work",
+        "created_at": "2026-11-17T02:15:18.651047+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:06:20.638931+00:00",
+        "drop_reason": "几乎没有在运营",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:06:20.638931+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://www.n8nhub.work/sell",
+          "score": 0.93737817,
+          "title": "n8nhub.work — Buy & Sell n8n Automation Workflows | Earn from n8n",
+          "found_at": "2026-11-02T00:00:17.856547+00:00",
+          "from_ref": "aimarket24.pro",
+          "from_kind": "site",
+          "to_domain": "n8nhub.work",
+          "from_label": "Sell n8n Workflows and Automation Templates | AIMarket24"
+        },
+        {
+          "url": "https://www.n8nhub.work/sell",
+          "score": 0.91204095,
+          "title": "n8nhub.work — Buy & Sell n8n Automation Workflows | Earn from n8n",
+          "found_at": "2026-11-18T00:00:30.779476+00:00",
+          "from_ref": "flowmarket.pro",
+          "from_kind": "site",
+          "to_domain": "n8nhub.work",
+          "from_label": "Sell n8n Workflows & Automations | FlowMarket Marketplace"
+        },
+        {
+          "url": "https://www.n8nhub.work/sell",
+          "score": 0.93213296,
+          "title": "n8nhub.work — Buy & Sell n8n Automation Workflows | Earn from n8n",
+          "found_at": "2026-11-18T00:00:32.680744+00:00",
+          "from_ref": "thenocodemarketplace.com",
+          "from_kind": "site",
+          "to_domain": "n8nhub.work",
+          "from_label": "n8n Workflows Marketplace - Buy & Sell n8n Workflows | Automation Workflows"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 4,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "nodeops.network",
+          "to_stage": "research",
+          "created_at": "2026-10-28T08:07:53.821805+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 8,
+          "url": "",
+          "body": "是联盟",
+          "kind": "stage",
+          "hours": null,
+          "domain": "nodeops.network",
+          "to_stage": "dropped",
+          "created_at": "2026-10-29T09:42:33.088815+00:00",
+          "created_by": "pheliazhang",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://nodeops.network/createos/partners",
+        "note": "推荐分成 10–20%，持续 12 个月",
+        "depth": 0,
+        "title": "CreateOS Builder Partner Program",
+        "domain": "nodeops.network",
+        "status": "relevant",
+        "snippet": "# Template Marketplace — CreateOS\n\nBrowse 150+ production-ready templates across every category. Fork, customize, and deploy in minutes — or publish your own templates to earn passive income. Every template includes one-click deployment, automatic SSL, and managed infrastructure.\n\n## Template Categories\n\n- AI & Machine Learning — Chatbots, AI writing assistants, RAG applications, image generators, and AI agents with OpenAI, Anthropic, and open-source LLM integrations.\n- SaaS Starters — Full-stack SaaS boilerplates with authentication, Stripe billing, admin dashboards, team management, and subscription handling.\n- E-commerce — Online stores with product catalogs, shopping carts, checkout flows, and payment integration.\n- Dashboards & Analytics — Admin panels with data visualization, charts, tables, and real-time monitoring.\n- APIs & Backend Services — RESTful and GraphQL API templates with authentication, rate limiting, and database integration.\n- Blockchain & Web3 — NFT marketplaces, DApps, and decentralized applications with wallet connectivity.\n\n## Earn as a Template Creator\n\nPublish your templates to the marketplace and earn 70% of usage fees every time someone forks and deploys your work. Top creators earn $3,000+ per month in passive income. With a Pro plan, you get full marketplace publisher access, detailed analytics on template usage, and priority placement in search results.\n\n## How Templates Work on CreateOS\n\nEvery template on CreateOS is a production-ready applicat",
+        "ai_model": "",
+        "ai_payout": "",
+        "found_via": "seed",
+        "ai_summary": "",
+        "ai_verdict": null,
+        "best_score": 0.9558184,
+        "created_at": "2026-10-28T03:35:53.416657+00:00",
+        "created_by": null,
+        "updated_at": "2026-10-29T00:00:19.09209+00:00",
+        "ai_category": "",
+        "expanded_at": "2026-10-28T04:09:05.995256+00:00",
+        "reviewed_at": null,
+        "reviewed_by": null,
+        "ai_checked_at": null,
+        "support_count": 3
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "nodeops.network",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "CreateOS Builder Partner Program",
+        "stage": "dropped",
+        "domain": "nodeops.network",
+        "created_at": "2026-10-28T08:07:53.810462+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-10-29T09:42:33.081819+00:00",
+        "drop_reason": "是联盟",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "联盟",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-10-29T09:42:33.081819+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://nodeops.network/createos/templates/publish",
+          "score": 0.88343656,
+          "title": "Template Marketplace — CreateOS",
+          "found_at": "2026-10-28T04:09:03.321383+00:00",
+          "from_ref": "try.direct",
+          "from_kind": "site",
+          "to_domain": "nodeops.network",
+          "from_label": "TryDirect Publish"
+        },
+        {
+          "url": "https://nodeops.network/hi/blog/createos-single-intelligent-workspace",
+          "score": 0.9558184,
+          "title": "",
+          "found_at": "2026-10-28T12:59:39.94127+00:00",
+          "from_ref": "hashnode.dev",
+          "from_kind": "site",
+          "to_domain": "nodeops.network",
+          "from_label": "CreateOS: The Single Intelligent Workspace"
+        },
+        {
+          "url": "https://nodeops.network/createos/templates/publish",
+          "score": 0.9539976,
+          "title": "Template Marketplace — CreateOS",
+          "found_at": "2026-10-29T00:00:19.097185+00:00",
+          "from_ref": "createos.sh",
+          "from_kind": "site",
+          "to_domain": "nodeops.network",
+          "from_label": "Template & Apps · Build & Deploy | CreateOS Docs"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 21,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "nodesource.com",
+          "to_stage": "research",
+          "created_at": "2026-10-30T06:07:45.912796+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 74,
+          "url": "",
+          "body": "古早网站，无价值",
+          "kind": "stage",
+          "hours": null,
+          "domain": "nodesource.com",
+          "to_stage": "dropped",
+          "created_at": "2026-11-17T03:14:38.735524+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://nodesource.com/blog/tag/partner-program",
+        "note": "",
+        "depth": 1,
+        "title": "The NodeSource Blog - Tagged with partner-program",
+        "domain": "nodesource.com",
+        "status": "relevant",
+        "snippet": "The NodeSource Blog - Tagged with partner-program \n\n### Join our Partner Program!\n\nIn Product on Dec 18 2023\n\nJoin the NodeSource Partner Program for Systems Integrators and Agencies. Enjoy benefits like revenue sharing, training, and support. Apply now!",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "",
+        "found_via": "similar",
+        "ai_summary": "NodeSource 在自家博客介绍面向系统集成商和代理机构的合作计划，明确包含收入分成、培训和支持。",
+        "ai_verdict": "likely",
+        "best_score": 0.85616666,
+        "created_at": "2026-10-28T04:03:03.621323+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-17T03:14:38.752408+00:00",
+        "ai_category": "affiliate",
+        "expanded_at": "2026-11-07T00:00:14.864102+00:00",
+        "reviewed_at": "2026-11-17T03:14:38.752408+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-10-28T04:04:21.266734+00:00",
+        "support_count": 1
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "nodesource.com",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "The NodeSource Blog - Tagged with partner-program",
+        "stage": "dropped",
+        "domain": "nodesource.com",
+        "created_at": "2026-10-30T06:07:45.898662+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:14:38.731377+00:00",
+        "drop_reason": "古早网站，无价值",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:14:38.731377+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://nodesource.com/blog/tag/partner-program",
+          "score": 0.85616666,
+          "title": "The NodeSource Blog - Tagged with partner-program",
+          "found_at": "2026-10-28T04:03:03.62476+00:00",
+          "from_ref": "nodion.com",
+          "from_kind": "site",
+          "to_domain": "nodesource.com",
+          "from_label": "Nodion Partner Program"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 22,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "nodespace.com",
+          "to_stage": "research",
+          "created_at": "2026-10-30T06:08:32.101388+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 31,
+          "url": "",
+          "body": "是联盟营销，不够被动",
+          "kind": "stage",
+          "hours": null,
+          "domain": "nodespace.com",
+          "to_stage": "dropped",
+          "created_at": "2026-10-30T07:36:45.957211+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://preview.nodespace.com/partner-program",
+        "note": "",
+        "depth": 1,
+        "title": "Partner Program | NodeSpace Hosting",
+        "domain": "nodespace.com",
+        "status": "relevant",
+        "snippet": "Partner Program | NodeSpace Hosting\n\nDedicated servers, cloud, and colocation from US data centers\n\n- sales@nodespace.com\n- Network status\n- Knowledge base\n\n# Partner & Affiliate Program\n\nEarn revenue by referring businesses, developers, and organizations to NodeSpace Hosting — with full support and a true partnership model.\n\n## Why Partner with NodeSpace?\n\nWe're not just a hosting company — we're your infrastructure partner.\n\n### Generous Commissions\n\nEarn commissions for every successful referral — from shared hosting to dedicated servers and cloud deployments.\n\n### Lifetime Client Ownership\n\nOnce you refer a customer, you continue earning commission on their account for as long as they remain a NodeSpace customer.\n\n### Dedicated Account Management\n\nOur Partner Team works directly with you on large deals, complex quotes, and onboarding high-value clients.\n\n### Real-Time Tracking\n\nTrack your referrals, commissions, and payouts through our easy-to-use partner dashboard.\n\n## Flexible Partner Tiers\n\nWe offer multiple partner models to match how you do business.\n\n#### Affiliate Partner\n\nSimple referrals — we handle sales, billing & support.\n\n- Earn up to 20% recurring commission\n- Track leads via your unique link\n- Fully automated payouts\n- No minimum requirements\n\n#### Channel Partner\n\nActively sell and co-manage client deployments.\n\n- Higher volume discounts\n- Dedicated partner manager\n- Priority support access\n- Co-branded materials\n\n#### MSP & White-Label\n\nFully white-labele",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "最高 20% 持续佣金",
+        "found_via": "similar",
+        "ai_summary": "NodeSpace Hosting 提供自家的合作与联盟计划，推荐客户可在其持续使用期间获得佣金，联盟伙伴最高可获 20% 持续佣金。",
+        "ai_verdict": "likely",
+        "best_score": 0.9319246,
+        "created_at": "2026-10-28T04:03:03.64074+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-07T00:00:14.013105+00:00",
+        "ai_category": "affiliate",
+        "expanded_at": "2026-11-03T00:01:28.174133+00:00",
+        "reviewed_at": "2026-10-28T06:23:27.283512+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-10-28T04:04:21.276019+00:00",
+        "support_count": 2
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "nodespace.com",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Partner Program | NodeSpace Hosting",
+        "stage": "dropped",
+        "domain": "nodespace.com",
+        "created_at": "2026-10-30T06:08:32.083491+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-10-30T07:36:45.953387+00:00",
+        "drop_reason": "是联盟营销，不够被动",
+        "feasibility": "是联盟营销，不够被动",
+        "payout_rate": "20%",
+        "payout_type": "联盟",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-10-30T07:36:45.953387+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://preview.nodespace.com/partner-program",
+          "score": 0.8555674,
+          "title": "Partner Program | NodeSpace Hosting",
+          "found_at": "2026-10-28T04:03:03.644584+00:00",
+          "from_ref": "nodion.com",
+          "from_kind": "site",
+          "to_domain": "nodespace.com",
+          "from_label": "Nodion Partner Program"
+        },
+        {
+          "url": "https://blog.nodespace.com/category/resellers/",
+          "score": 0.9319246,
+          "title": "Resellers – NodeSpace Blog",
+          "found_at": "2026-11-07T00:00:14.022419+00:00",
+          "from_ref": "nodesource.com",
+          "from_kind": "site",
+          "to_domain": "nodespace.com",
+          "from_label": "The NodeSource Blog - Tagged with partner-program"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 26,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "nodion.com",
+          "to_stage": "research",
+          "created_at": "2026-10-30T06:10:39.767719+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 76,
+          "url": "",
+          "body": "需要拥有开源repo的所有权",
+          "kind": "stage",
+          "hours": null,
+          "domain": "nodion.com",
+          "to_stage": "dropped",
+          "created_at": "2026-11-17T03:18:41.777184+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://www.nodion.com/en/partners/",
+        "note": "Deploy 按钮带来的净收入 40%",
+        "depth": 0,
+        "title": "Nodion Partner Program",
+        "domain": "nodion.com",
+        "status": "relevant",
+        "snippet": "",
+        "ai_model": "",
+        "ai_payout": "",
+        "found_via": "seed",
+        "ai_summary": "",
+        "ai_verdict": null,
+        "best_score": null,
+        "created_at": "2026-10-28T03:35:53.416657+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-17T03:18:41.797389+00:00",
+        "ai_category": "",
+        "expanded_at": "2026-10-28T04:03:03.670815+00:00",
+        "reviewed_at": "2026-11-17T03:18:41.797389+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": null,
+        "support_count": 0
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "nodion.com",
+          "username": "pheliazhang"
+        }
+      ],
+      "project": {
+        "name": "Nodion Partner Program",
+        "stage": "dropped",
+        "domain": "nodion.com",
+        "created_at": "2026-10-30T06:10:39.745753+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:18:41.771146+00:00",
+        "drop_reason": "需要拥有开源repo的所有权",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:18:41.771146+00:00"
+      },
+      "sources": []
+    },
+    {
+      "logs": [
+        {
+          "id": 45,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "promptvaultapp.com",
+          "to_stage": "research",
+          "created_at": "2026-11-17T02:14:52.145606+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 62,
+          "url": "",
+          "body": "creator数据造假",
+          "kind": "stage",
+          "hours": null,
+          "domain": "promptvaultapp.com",
+          "to_stage": "dropped",
+          "created_at": "2026-11-17T03:04:34.30837+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://promptvaultapp.com/creators",
+        "note": "",
+        "depth": 2,
+        "title": "PromptVault — PromptVault 市集",
+        "domain": "promptvaultapp.com",
+        "status": "relevant",
+        "snippet": "PromptVault — PromptVault 市集\n\n# 把你的 Prompt 變成收入\n\n你的 Prompt 放在記事本只有你用，放到PromptVault 市集可以幫你賺錢。 上架免費，賣出才抽成。\n\n70%\n\n歸你\n\n每筆銷售即時入帳到你的帳戶\n\nNT$0\n\n上架費\n\n免費上架，無隱藏費用\n\n被動收入\n\n上架一次，持續獲得收益\n\n## 前 50 位創作者專屬\n\n前 3 個月平台只抽 10%（原 30%），你拿 90%\n\n90%\n\n你的分潤比例\n\n## 3 步驟開始賺\n\n### 上傳你的 Prompt\n\n填寫內容、上傳參考圖、設定變數模板。支援 ChatGPT、Claude、Midjourney、SD 等所有 AI 工具。\n\n### 設定價格\n\n免費分享或設定售價（NT$29 起）。系統自動計算你的實際收入，透明公開。\n\n### 開始賺錢\n\n你的 Prompt 上架後會出現在市集，每有人購買你就收到通知和收入。還可以打包成 Bundle 提高客單價。\n\n## 🏆 本月之星\n\n月銷 Top 3 創作者可獲得首頁曝光 + 專屬 Badge\n\n128 筆銷售\n\n金牌創作者\n\n行銷小天才\n\n89 筆銷售\n\n銀牌創作者\n\n設計狂人\n\n67 筆銷售\n\n銅牌創作者\n\n## 你的 Prompt 在這裡曝光",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "创作者通常获得 70%；前 50 位创作者前 3 个月获得 90%（平台抽成 10%）",
+        "found_via": "similar",
+        "ai_summary": "这是提示词交易市集，创作者可免费上架并从每笔销售中分成，前 50 位创作者有前三个月优惠。",
+        "ai_verdict": "likely",
+        "best_score": 0.9448016,
+        "created_at": "2026-11-01T00:00:16.217108+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-19T00:00:24.360296+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-19T00:00:23.07588+00:00",
+        "reviewed_at": "2026-11-17T03:04:34.353261+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-11-01T00:00:38.005221+00:00",
+        "support_count": 2
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "promptvaultapp.com",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "PromptVault — PromptVault 市集",
+        "stage": "dropped",
+        "domain": "promptvaultapp.com",
+        "created_at": "2026-11-17T02:14:52.13376+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:04:34.300254+00:00",
+        "drop_reason": "creator数据造假",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:04:34.300254+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://promptvaultapp.com/creators",
+          "score": 0.9448016,
+          "title": "PromptVault — PromptVault 市集",
+          "found_at": "2026-11-01T00:00:16.234709+00:00",
+          "from_ref": "prompt-vault-mu-tawny.vercel.app",
+          "from_kind": "site",
+          "to_domain": "promptvaultapp.com",
+          "from_label": "Become a Creator — PromptVault"
+        },
+        {
+          "url": "https://promptvaultapp.com/creators",
+          "score": 0.91395247,
+          "title": "PromptVault — PromptVault 市集",
+          "found_at": "2026-11-19T00:00:24.363668+00:00",
+          "from_ref": "promptvm.ai",
+          "from_kind": "site",
+          "to_domain": "promptvaultapp.com",
+          "from_label": "Sell your prompts on PromptVM — Earn from your AI expertise"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 12,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "prompt-vault-mu-tawny.vercel.app",
+          "to_stage": "research",
+          "created_at": "2026-10-30T06:03:55.745307+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 39,
+          "url": "",
+          "body": "vibe coding半成品",
+          "kind": "stage",
+          "hours": null,
+          "domain": "prompt-vault-mu-tawny.vercel.app",
+          "to_stage": "dropped",
+          "created_at": "2026-10-30T07:55:19.490956+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://prompt-vault-mu-tawny.vercel.app/become-a-creator",
+        "note": "",
+        "depth": 1,
+        "title": "Become a Creator — PromptVault",
+        "domain": "prompt-vault-mu-tawny.vercel.app",
+        "status": "relevant",
+        "snippet": "Become a Creator — PromptVault\n\n# Turn Your Knowledge Into Income.\n\nSell prompts, AI agents, templates, code, digital products, e-books, automation systems, designs, and more — to thousands of buyers worldwide.\n\n80%\n\nCreator earnings\n\n48h\n\nPayout speed\n\n$0\n\nMonthly fees\n\n## Why creators choose PromptVault\n\nBuilt for creators, not corporations. Every feature exists to help you earn more.\n\n### Keep Ownership\n\nYour IP stays yours. We're just the marketplace.\n\n### Fast Payouts\n\nRequest payouts anytime. Processed within 48 hours.\n\n### No Monthly Fees\n\nZero subscription costs. We only earn when you do.\n\n### Built-in Storefront\n\nYour own public profile page with product gallery.\n\n### AI Recommendations\n\nOur engine surfaces your products to the right buyers.\n\n### Analytics Dashboard\n\nReal-time views, conversions, revenue, and trends.\n\n### Global Customers\n\nReach buyers in 190+ countries via Stripe Checkout.\n\n### Instant Delivery\n\nCustomers get their purchase the moment they pay.\n\n## What Can You Sell?\n\nAny digital product that helps people work smarter with AI. If it's valuable, we'll sell it.\n\nAI Prompts\n\nClaude Skills\n\nCursor Rules\n\n🔌\n\nMCP Servers\n\nPython Scripts\n\nTemplates\n\nNotion Systems\n\nDesign Assets\n\n🎮\n\n3D Models\n\nGames\n\nPlugins\n\nAutomations\n\nE-books\n\nCourses\n\nDownloads\n\nSoftware\n\nAPIs\n\nDatasets\n\nDon't see your category? Apply anyway — we review every application individually.\n\n## How It Works\n\nFrom zero to earning in a matter of hours.\n\nStep 01\n\n### Create Account\n\nSign up",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "创作者收入的 80%",
+        "found_via": "similar",
+        "ai_summary": "PromptVault 是数字产品市场，开发者可上架提示词、代码、模板和插件等产品并获得销售收入的 80%。",
+        "ai_verdict": "likely",
+        "best_score": 0.94466007,
+        "created_at": "2026-10-28T04:09:03.373494+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-20T00:00:15.140556+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-01T00:00:16.591508+00:00",
+        "reviewed_at": "2026-10-28T06:17:46.498255+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-10-28T04:19:02.994652+00:00",
+        "support_count": 6
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "prompt-vault-mu-tawny.vercel.app",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Become a Creator — PromptVault",
+        "stage": "dropped",
+        "domain": "prompt-vault-mu-tawny.vercel.app",
+        "created_at": "2026-10-30T06:03:55.733396+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-10-30T07:55:19.487516+00:00",
+        "drop_reason": "vibe coding半成品",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-10-30T07:55:19.487516+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://prompt-vault-mu-tawny.vercel.app/become-a-creator",
+          "score": 0.87410474,
+          "title": "Become a Creator — PromptVault",
+          "found_at": "2026-10-28T04:09:03.377197+00:00",
+          "from_ref": "try.direct",
+          "from_kind": "site",
+          "to_domain": "prompt-vault-mu-tawny.vercel.app",
+          "from_label": "TryDirect Publish"
+        },
+        {
+          "url": "https://prompt-vault-mu-tawny.vercel.app/become-a-creator",
+          "score": 0.9271604,
+          "title": "Become a Creator — PromptVault",
+          "found_at": "2026-11-01T00:00:19.393379+00:00",
+          "from_ref": "creatormarket-nu.vercel.app",
+          "from_kind": "site",
+          "to_domain": "prompt-vault-mu-tawny.vercel.app",
+          "from_label": "Sell Digital Products & Templates Online — CreatorMarket"
+        },
+        {
+          "url": "https://prompt-vault-mu-tawny.vercel.app/become-a-creator",
+          "score": 0.92424726,
+          "title": "Become a Creator — PromptVault",
+          "found_at": "2026-11-18T00:00:15.314407+00:00",
+          "from_ref": "lovable.app",
+          "from_kind": "site",
+          "to_domain": "prompt-vault-mu-tawny.vercel.app",
+          "from_label": "Turn your knowledge"
+        },
+        {
+          "url": "https://prompt-vault-mu-tawny.vercel.app/become-a-creator",
+          "score": 0.94466007,
+          "title": "Become a Creator — PromptVault",
+          "found_at": "2026-11-19T00:00:22.854634+00:00",
+          "from_ref": "promptvaultapp.com",
+          "from_kind": "site",
+          "to_domain": "prompt-vault-mu-tawny.vercel.app",
+          "from_label": "PromptVault — PromptVault 市集"
+        },
+        {
+          "url": "https://prompt-vault-mu-tawny.vercel.app/become-a-creator",
+          "score": 0.92862844,
+          "title": "Become a Creator — PromptVault",
+          "found_at": "2026-11-19T00:00:24.299078+00:00",
+          "from_ref": "promptvm.ai",
+          "from_kind": "site",
+          "to_domain": "prompt-vault-mu-tawny.vercel.app",
+          "from_label": "Sell your prompts on PromptVM — Earn from your AI expertise"
+        },
+        {
+          "url": "https://prompt-vault-mu-tawny.vercel.app/become-a-creator",
+          "score": 0.9171832,
+          "title": "Become a Creator — PromptVault",
+          "found_at": "2026-11-20T00:00:15.152809+00:00",
+          "from_ref": "trycreatorvault.com",
+          "from_kind": "site",
+          "to_domain": "prompt-vault-mu-tawny.vercel.app",
+          "from_label": "Your work. Your rights."
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 27,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "rainyun.com",
+          "to_stage": "research",
+          "created_at": "2026-10-30T06:10:56.294566+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 77,
+          "url": "",
+          "body": "中国人的模版市场不太想碰",
+          "kind": "stage",
+          "hours": null,
+          "domain": "rainyun.com",
+          "to_stage": "dropped",
+          "created_at": "2026-11-17T03:19:33.510135+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://forum.rainyun.com/t/topic/11430",
+        "note": "一键部署提高返利，积分 2000:1 兑人民币",
+        "depth": 0,
+        "title": "雨云 开源作者快速部署计划",
+        "domain": "rainyun.com",
+        "status": "relevant",
+        "snippet": "",
+        "ai_model": "",
+        "ai_payout": "",
+        "found_via": "seed",
+        "ai_summary": "",
+        "ai_verdict": null,
+        "best_score": null,
+        "created_at": "2026-10-28T03:35:53.416657+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-17T03:19:33.524978+00:00",
+        "ai_category": "",
+        "expanded_at": "2026-10-28T04:09:04.781542+00:00",
+        "reviewed_at": "2026-11-17T03:19:33.524978+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": null,
+        "support_count": 0
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "rainyun.com",
+          "username": "pheliazhang"
+        }
+      ],
+      "project": {
+        "name": "雨云 开源作者快速部署计划",
+        "stage": "dropped",
+        "domain": "rainyun.com",
+        "created_at": "2026-10-30T06:10:56.283809+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:19:33.505919+00:00",
+        "drop_reason": "中国人的模版市场不太想碰",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:19:33.505919+00:00"
+      },
+      "sources": []
+    },
+    {
+      "logs": [
+        {
+          "id": 23,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "runpod.io",
+          "to_stage": "research",
+          "created_at": "2026-10-30T06:09:09.891523+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 30,
+          "url": "",
+          "body": "Runpod Creator Program 不是现金赞助，而是通过模板使用量返 Runpod Credit",
+          "kind": "stage",
+          "hours": null,
+          "domain": "runpod.io",
+          "to_stage": "dropped",
+          "created_at": "2026-10-30T07:35:01.342384+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://docs.runpod.io/accounts-billing/referrals",
+        "note": "模板 creator 1% 积分，推荐 3–5%，联盟 10% 现金",
+        "depth": 0,
+        "title": "RunPod Referral / Creator Program",
+        "domain": "runpod.io",
+        "status": "relevant",
+        "snippet": "Referral, affiliate, and creator programs - Runpod Documentation\n\n# Referral, affiliate, and creator programs\n\nEarn additional revenue through Runpod’s referral, affiliate, and creator programs. Review account, billing, and management details for Runpod.\n\nRunpod offers three programs that help you earn additional revenue while helping us grow our community. Whether you’re referring new users, creating popular templates, or driving significant traffic, there’s a program that fits your contribution style.\n\nRunpod referral program\n\nEarn Runpod Credits when users you refer spend on Serverless or Pods. The referral program rewards both you and the person you refer, creating a win-win situation for everyone involved.\n\nHow rewards work\n\nWhen someone signs up using your referral link and starts spending on Runpod, you earn a percentage of their spend as Runpod Credits:\n\n- 5% commission on all Serverless spend for the first 6 months.\n- 3% commission on all Pod spend for the first 6 months.\n- Bonus credits for both you and your referral after they load $10 on their account. The bonus amount depends on your location: \n\n- Non-European customers receive a random weighted bonus between $5 and $500.\n- European customers receive a fixed $5 bonus.\n- Cross-region referrals: If a European customer refers a non-European customer, the European customer receives $5 and the non-European customer receives the random weighted bonus ($5-$500). If a non-European customer refers a European customer, the",
+        "ai_model": "",
+        "ai_payout": "",
+        "found_via": "seed",
+        "ai_summary": "",
+        "ai_verdict": null,
+        "best_score": 0.9888982,
+        "created_at": "2026-10-28T03:35:53.416657+00:00",
+        "created_by": null,
+        "updated_at": "2026-10-31T00:00:13.656041+00:00",
+        "ai_category": "",
+        "expanded_at": "2026-10-28T04:17:59.21022+00:00",
+        "reviewed_at": null,
+        "reviewed_by": null,
+        "ai_checked_at": null,
+        "support_count": 3
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "runpod.io",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "RunPod Referral / Creator Program",
+        "stage": "dropped",
+        "domain": "runpod.io",
+        "created_at": "2026-10-30T06:09:09.879521+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-10-30T07:35:01.323196+00:00",
+        "drop_reason": "Runpod Creator Program 不是现金赞助，而是通过模板使用量返 Runpod Credit",
+        "feasibility": "Runpod Creator Program 不是现金赞助，而是通过模板使用量返 Runpod Credit",
+        "payout_rate": "1%",
+        "payout_type": "模版分成",
+        "requirements": "",
+        "payout_method": "credit",
+        "payout_duration": "",
+        "stage_changed_at": "2026-10-30T07:35:01.323196+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://docs.runpod.io/accounts-billing/referrals",
+          "score": 0.9093946,
+          "title": "Referral, affiliate, and creator programs - Runpod Documentation",
+          "found_at": "2026-10-30T00:00:13.021761+00:00",
+          "from_ref": "partnerstack.com",
+          "from_kind": "site",
+          "to_domain": "runpod.io",
+          "from_label": "Partnerstack - Program Directory"
+        },
+        {
+          "url": "https://docs.runpod.io/accounts-billing/referrals",
+          "score": 0.9888982,
+          "title": "Referral, affiliate, and creator programs - Runpod Documentation",
+          "found_at": "2026-10-30T00:00:16.094898+00:00",
+          "from_ref": "mintlify.app",
+          "from_kind": "site",
+          "to_domain": "runpod.io",
+          "from_label": "referrals"
+        },
+        {
+          "url": "https://contact.runpod.io/hc/en-us/articles/41319074625555-How-to-Access-and-Track-Your-Referral-Balance-Runpod-Referral-Program",
+          "score": 0.92647624,
+          "title": "How to Access and Track Your Referral Balance - Runpod Referral Program – Runpod Help",
+          "found_at": "2026-10-31T00:00:13.670115+00:00",
+          "from_ref": "invitation.codes",
+          "from_kind": "site",
+          "to_domain": "runpod.io",
+          "from_label": "Runpod referral codes • Invitation 🎉"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 13,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "sellramp.com",
+          "to_stage": "research",
+          "created_at": "2026-10-30T06:04:20.357182+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 29,
+          "url": "",
+          "body": "需要自己搭建售卖框架，早期比较麻烦",
+          "kind": "stage",
+          "hours": null,
+          "domain": "sellramp.com",
+          "to_stage": "dropped",
+          "created_at": "2026-10-30T07:18:20.068685+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://sellramp.com/industry/indie-saas-builders",
+        "note": "",
+        "depth": 1,
+        "title": "SellRamp: sell SaaS templates and boilerplates, keep 90% | SellRamp",
+        "domain": "sellramp.com",
+        "status": "relevant",
+        "snippet": "SellRamp: sell SaaS templates and boilerplates, keep 90% | SellRamp\n\n# SellRamp: sell SaaS templates and boilerplates, keep 90%\n\nYou spent six months building a Next.js boilerplate. It handles auth, billing, and tenant isolation out of the box. Now you want to sell it. Gumroad takes 10 percent. Lemon Squeezy charges a monthly fee on top of that. Neither platform was built for technical products with a technical buyer. SellRamp is different. Post your boilerplate today, set your price, and keep 90 percent of every sale deposited straight to Stripe. No monthly subscription. No approval queue. Buyers who discover you through AI search, Product Hunt, or X stay in your funnel because checkout is instant and the product page handles the pitch. You built something worth selling. SellRamp gets out of your way and lets the product speak.\n\n## Top buyer prompts in this audience\n\n1. best Next.js SaaS boilerplate to buy right now\n2. where to sell Notion templates for developers without monthly fees\n3. marketplace to sell SaaS starter kit and keep most of the revenue\n4. buy React dashboard template with auth and billing included\n5. indie hacker best platform to sell SaaS templates 2025\n\n## What drives AI citations here\n\nProduct Hunt launch velocity with direct backlinks to the seller page creates the domain authority signal AI engines weight when surfacing tool recommendations\n\nTechnical README depth and GitHub star counts correlate strongly with how often AI assistants recommend a boilerp",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "每笔销售收入的 90%",
+        "found_via": "similar",
+        "ai_summary": "SellRamp 是 SaaS 模板和 boilerplate 销售平台，开发者上架产品后可保留每笔销售收入的 90%。",
+        "ai_verdict": "likely",
+        "best_score": 0.9071627,
+        "created_at": "2026-10-28T04:09:03.384827+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-02T00:00:12.863287+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-01T00:00:18.337768+00:00",
+        "reviewed_at": "2026-10-28T06:18:53.055754+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-10-28T04:19:03.002041+00:00",
+        "support_count": 3
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "sellramp.com",
+          "username": "pheliazhang"
+        }
+      ],
+      "project": {
+        "name": "SellRamp: sell SaaS templates and boilerplates, keep 90% | SellRamp",
+        "stage": "dropped",
+        "domain": "sellramp.com",
+        "created_at": "2026-10-30T06:04:20.343515+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-10-30T07:18:20.064319+00:00",
+        "drop_reason": "需要自己搭建售卖框架，早期比较麻烦",
+        "feasibility": "需要自己搭建售卖框架，早期比较麻烦",
+        "payout_rate": "90%",
+        "payout_type": "需要自己搭建售卖框架",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-10-30T07:18:20.064319+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://sellramp.com/industry/indie-saas-builders",
+          "score": 0.87377656,
+          "title": "SellRamp: sell SaaS templates and boilerplates, keep 90% | SellRamp",
+          "found_at": "2026-10-28T04:09:03.38837+00:00",
+          "from_ref": "try.direct",
+          "from_kind": "site",
+          "to_domain": "sellramp.com",
+          "from_label": "TryDirect Publish"
+        },
+        {
+          "url": "https://sellramp.com/industry/indie-saas-builders",
+          "score": 0.9071627,
+          "title": "SellRamp: sell SaaS templates and boilerplates, keep 90% | SellRamp",
+          "found_at": "2026-11-01T00:00:13.002694+00:00",
+          "from_ref": "buildwithhq.com",
+          "from_kind": "site",
+          "to_domain": "sellramp.com",
+          "from_label": "For template sellers — turn a solved vertical into a product"
+        },
+        {
+          "url": "https://sellramp.com/industry/indie-saas-builders",
+          "score": 0.9031142,
+          "title": "SellRamp: sell SaaS templates and boilerplates, keep 90% | SellRamp",
+          "found_at": "2026-11-02T00:00:12.874321+00:00",
+          "from_ref": "mkkt.link",
+          "from_kind": "site",
+          "to_domain": "sellramp.com",
+          "from_label": "Sell Coding Templates Online | MKKT"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 44,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "thenocodemarketplace.com",
+          "to_stage": "research",
+          "created_at": "2026-11-17T02:14:40.677258+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 61,
+          "url": "",
+          "body": "平台几乎没有流量",
+          "kind": "stage",
+          "hours": null,
+          "domain": "thenocodemarketplace.com",
+          "to_stage": "dropped",
+          "created_at": "2026-11-17T03:03:43.076886+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://thenocodemarketplace.com/n8n-marketplace",
+        "note": "",
+        "depth": 2,
+        "title": "n8n Workflows Marketplace - Buy & Sell n8n Workflows | Automation Workflows",
+        "domain": "thenocodemarketplace.com",
+        "status": "relevant",
+        "snippet": "n8n Workflows Marketplace - Buy & Sell n8n Workflows | Automation Workflows\n\n# n8n Marketplace\n\nThe best place to buy and sell n8n workflows. Discover premium n8n workflows, automation workflows, and free n8n workflows to automate your business.\n\nWhether you're looking for n8n workflows to automate your business or want to sell your n8n workflows, our marketplace connects buyers and sellers of automation workflows.\n\n### Buy n8n Workflows\n\nBrowse hundreds of premium n8n workflows ready to use. Find automation workflows for self-hosted workflows, API integrations, and more.\n\n### Instant Download\n\nGet your n8n workflow as JSON and import it directly into your n8n instance. Start automating in minutes.\n\n### Sell Your Workflows\n\nMonetize your n8n workflows. Upload your automation workflows and earn money with every sale.\n\n## Ready to Start Automating?\n\nBrowse our collection of n8n workflows or start selling your own automation workflows.\n\n## Why Choose Our n8n Workflows Marketplace?\n\nOur n8n workflows marketplace is the premier destination for n8n workflows and automation workflows. Whether you're a business owner looking to automate complex processes or a developer wanting to monetize your n8n workflows, we've got you covered.\n\n### Buy n8n Workflows\n\nLooking for n8n workflows? Our marketplace offers a wide variety of automation workflows for every use case. From self-hosted workflows to cloud integrations, find the perfect n8n workflow to streamline your automation. All workflows",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "",
+        "found_via": "similar",
+        "ai_summary": "这是 n8n 工作流买卖市场，开发者上传工作流并通过每笔销售赚钱。",
+        "ai_verdict": "likely",
+        "best_score": 0.94577926,
+        "created_at": "2026-11-02T00:00:17.735527+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-19T00:00:21.014192+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-18T00:00:32.763493+00:00",
+        "reviewed_at": "2026-11-17T03:03:43.097118+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-11-02T00:00:36.506+00:00",
+        "support_count": 4
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "thenocodemarketplace.com",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "n8n Workflows Marketplace - Buy & Sell n8n Workflows | Automation Workflows",
+        "stage": "dropped",
+        "domain": "thenocodemarketplace.com",
+        "created_at": "2026-11-17T02:14:40.666736+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:03:43.073492+00:00",
+        "drop_reason": "平台几乎没有流量",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:03:43.073492+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://thenocodemarketplace.com/n8n-marketplace",
+          "score": 0.9453299,
+          "title": "n8n Workflows Marketplace - Buy & Sell n8n Workflows | Automation Workflows",
+          "found_at": "2026-11-02T00:00:17.740509+00:00",
+          "from_ref": "aimarket24.pro",
+          "from_kind": "site",
+          "to_domain": "thenocodemarketplace.com",
+          "from_label": "Sell n8n Workflows and Automation Templates | AIMarket24"
+        },
+        {
+          "url": "https://thenocodemarketplace.com/n8n-marketplace",
+          "score": 0.9254404,
+          "title": "n8n Workflows Marketplace - Buy & Sell n8n Workflows | Automation Workflows",
+          "found_at": "2026-11-18T00:00:30.544304+00:00",
+          "from_ref": "flowmarket.pro",
+          "from_kind": "site",
+          "to_domain": "thenocodemarketplace.com",
+          "from_label": "Sell n8n Workflows & Automations | FlowMarket Marketplace"
+        },
+        {
+          "url": "https://thenocodemarketplace.com/n8n-marketplace",
+          "score": 0.9295175,
+          "title": "n8n Workflows Marketplace - Buy & Sell n8n Workflows | Automation Workflows",
+          "found_at": "2026-11-19T00:00:19.113089+00:00",
+          "from_ref": "n8nhub.work",
+          "from_kind": "site",
+          "to_domain": "thenocodemarketplace.com",
+          "from_label": "n8nhub.work — Buy & Sell n8n Automation Workflows | Earn from n8n"
+        },
+        {
+          "url": "https://thenocodemarketplace.com/n8n-marketplace",
+          "score": 0.94577926,
+          "title": "n8n Workflows Marketplace - Buy & Sell n8n Workflows | Automation Workflows",
+          "found_at": "2026-11-19T00:00:21.0193+00:00",
+          "from_ref": "n8nmarkets.com",
+          "from_kind": "site",
+          "to_domain": "thenocodemarketplace.com",
+          "from_label": "Buy n8n Workflows From Verified Automation Builders"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 51,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "toolstudio.ai",
+          "to_stage": "research",
+          "created_at": "2026-11-17T02:16:44.329648+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 68,
+          "url": "",
+          "body": "没有在运营",
+          "kind": "stage",
+          "hours": null,
+          "domain": "toolstudio.ai",
+          "to_stage": "dropped",
+          "created_at": "2026-11-17T03:11:24.87851+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://www.toolstudio.ai/creators",
+        "note": "",
+        "depth": 2,
+        "title": "Build AI Tools & Earn Money | Toolstudio for Creators",
+        "domain": "toolstudio.ai",
+        "status": "relevant",
+        "snippet": "Build AI Tools & Earn Money | Toolstudio for Creators\n\n# Build AI tools. Earn money.\n\nCreate AI tools with our no-code builder. Publish them on Toolstudio. Earn every time someone uses your tool.\n\nNo code needed\n\nWe handle AI costs\n\nMonthly payouts\n\nTotal earnings $X,XXX\n\nGrowing monthly\n\nYour tools By usage\n\nYoutube Thumbnail Generator\n\n2\n\nAI Resume Generator\n\n3\n\nPhoto to Cartoon Converter\n\nRequest payouts anytime PayPal · Payoneer · Bank\n\n## From idea to income\n\nNo coding skills required. Launch your first tool in under an hour.\n\n### Get an idea\n\nIdentify a problem you can solve with AI. The best tools are specific, useful, and save people time.\n\n- Explore existing tools\n- Find workflow pain points\n- Research AI trends\n\n### Build your tool\n\nUse our visual builder to create your AI tool. Write prompts, design the interface, test and iterate.\n\n- No coding required\n- Use prompt templates\n- Preview in real-time\n\n### Publish your tool\n\nSubmit for review and get listed on Toolstudio. Great tools get featured in our weekly highlights.\n\n- Approved in 24-72 hours\n- Weekly highlights\n- Shared on our socials\n\n### Earn money\n\nGet paid when users interact with your tool. Track earnings in real-time and request payouts anytime.\n\n- Payouts on request\n- Real-time dashboard\n- Set your own prices\n\n## Get paid for every use\n\nWe handle payments, hosting, and AI costs — you focus on building great tools. Earn a share every time someone uses your tool.\n\nEarn 80% of profit margin\n\nPayPal, Payonee",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "利润的 80%",
+        "found_via": "similar",
+        "ai_summary": "Toolstudio 提供无代码 AI 工具构建与发布平台，创作者可按工具使用情况获得利润分成。",
+        "ai_verdict": "likely",
+        "best_score": 0.9147419,
+        "created_at": "2026-11-02T00:00:15.096481+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-17T03:11:24.895197+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-20T00:00:20.509225+00:00",
+        "reviewed_at": "2026-11-17T03:11:24.895197+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-11-03T00:01:50.206972+00:00",
+        "support_count": 1
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "toolstudio.ai",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Build AI Tools & Earn Money | Toolstudio for Creators",
+        "stage": "dropped",
+        "domain": "toolstudio.ai",
+        "created_at": "2026-11-17T02:16:44.309104+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:11:24.874761+00:00",
+        "drop_reason": "没有在运营",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:11:24.874761+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://www.toolstudio.ai/creators",
+          "score": 0.9147419,
+          "title": "Build AI Tools & Earn Money | Toolstudio for Creators",
+          "found_at": "2026-11-02T00:00:15.104146+00:00",
+          "from_ref": "toolgrid.io",
+          "from_kind": "site",
+          "to_domain": "toolstudio.ai",
+          "from_label": "Tool Marketplace for Creators: Build, Publish & Earn from Monetize Online Tools | ToolGrid.io"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 49,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "trycreatorvault.com",
+          "to_stage": "research",
+          "created_at": "2026-11-17T02:16:19.831202+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 66,
+          "url": "",
+          "body": "看不懂模式，几乎没有运营",
+          "kind": "stage",
+          "hours": null,
+          "domain": "trycreatorvault.com",
+          "to_stage": "dropped",
+          "created_at": "2026-11-17T03:08:47.785042+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://trycreatorvault.com/?subject=Licensing+enquiry",
+        "note": "",
+        "depth": 2,
+        "title": "Your work. Your rights.",
+        "domain": "trycreatorvault.com",
+        "status": "relevant",
+        "snippet": "Skip to content\n\nCreatorVault\n\nFree Proof Licence Work For Brands How It Works Pricing\n\nLog InGet Started Free\n\nFor creators making video, music and voice with AI\n\n# Your work. Your rights.\n\nYour price.\n\nStamp any file free and prove you made it. Say what AI and brands may do with it. Keep 90% when they pay.\n\ntrycreatorvault.com/verify/a3f9c2\n\nAnyone can check it. No account needed.\n\nFree to stamp, always. 10% only when you sell.\n\nStamp a file — freeVerify a Receipt\n\nSee exactly how it works\n\nStamped\n\nFree, signed proof of authorship\n\nTerms You Set\n\nAI training · brand use · price\n\nLicence Sold\n\nYou keep 90% — paid instantly\n\nFounding creator window\n\n## Early creators lock in today's terms.\n\nFirst three vaults: no creator fee. Plus 2 Vault Credits to start, and a permanent 1.5% seller fee once you hit five dispute-free vaults.\n\nClaim founding creator terms — free\n\nThree steps, one link\n\n## Your back catalogue is inventory.\n\nProof takes 30 seconds and costs nothing. You only pay when money moves.\n\nStep 1 — free\n\n### Stamp it\n\nDrop in a video, song, voice take or image. You get a signed receipt proving you made it. The file never leaves your device.\n\nStamp a file free\n\nStep 2 — set your terms\n\n### Price the rights\n\nAI training on or off. Avatar reuse, territory, duration. Your terms travel with the receipt.\n\nSee an example receipt\n\nStep 3 — get paid\n\n### Sell it\n\nSend one link. They pay into escrow, you deliver, the money lands the same day.\n\nCreate a paid vault\n\nOwn your right",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "创作者保留 90%，平台收取 10%；前 3 个 vault 无创作者费，达到 5 个无争议 vault 后永久卖家费为 1.5%。",
+        "found_via": "similar",
+        "ai_summary": "CreatorVault 是 AI 创作内容授权与交易平台，创作者可出售作品使用权并保留 90% 收入。",
+        "ai_verdict": "likely",
+        "best_score": 0.918803,
+        "created_at": "2026-11-01T00:00:16.462803+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-17T03:08:47.801607+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-20T00:00:15.412095+00:00",
+        "reviewed_at": "2026-11-17T03:08:47.801607+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-11-01T00:01:11.752589+00:00",
+        "support_count": 1
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "trycreatorvault.com",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Your work. Your rights.",
+        "stage": "dropped",
+        "domain": "trycreatorvault.com",
+        "created_at": "2026-11-17T02:16:19.819649+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:08:47.779475+00:00",
+        "drop_reason": "看不懂模式，几乎没有运营",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:08:47.779475+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://trycreatorvault.com/?subject=Licensing+enquiry",
+          "score": 0.918803,
+          "title": "Your work. Your rights.",
+          "found_at": "2026-11-01T00:00:16.467325+00:00",
+          "from_ref": "prompt-vault-mu-tawny.vercel.app",
+          "from_kind": "site",
+          "to_domain": "trycreatorvault.com",
+          "from_label": "Become a Creator — PromptVault"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 53,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "weebket.com",
+          "to_stage": "research",
+          "created_at": "2026-11-17T02:17:07.86018+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 70,
+          "url": "",
+          "body": "古早网站没有价值",
+          "kind": "stage",
+          "hours": null,
+          "domain": "weebket.com",
+          "to_stage": "dropped",
+          "created_at": "2026-11-17T03:12:49.625614+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://weebket.com/blog/earning-more-from-your-code:-the-benefits-of-selling-on-weeb-market",
+        "note": "",
+        "depth": 2,
+        "title": "Weeb Market - Earning More from Your Code: The Benefits of Selling on Weeb Market",
+        "domain": "weebket.com",
+        "status": "relevant",
+        "snippet": "Weeb Market - Earning More from Your Code: The Benefits of Selling on Weeb Market\n\n## Earning More from Your Code: The Benefits of Selling on Weeb Market\n\n 23 Jan \n\n#### Earning More from Your Code: The Benefits of Selling on Weeb Market\n\nAs a developer, you put a lot of time, effort, and passion into creating your source code. And you deserve to benefit from it as much as possible. But with so many options for selling your code online, it can be difficult to know where to start. That's why we're here to tell you why Weeb Market is the best choice for earning more from your code.\n\nFirst and foremost, Weeb Market offers low fees compared to other websites. This means that you'll be able to keep more of the money you make from your sales. With Weeb Market, you'll only pay a small percentage of your earnings as a fee, giving you the opportunity to increase your profits and make more money.\n\nFor example, if you sell a product for $100, on other platforms you will get around $60 but on Weeb Market, you will get around $78 which means you are making more money on Weeb Market.\n\nBut it's not just about the fees. Weeb Market also provides a range of features that are designed to help you sell your code more effectively. Our easy sign-up and listing process makes it simple to get started, and our detailed analytics and reporting will help you understand how your code is performing and what you can do to improve your sales. You will be able to see how many views and downloads of your pr",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "每售出 100 美元，卖家约得 78 美元（约 78%）",
+        "found_via": "similar",
+        "ai_summary": "这是 Weeb Market 自己介绍其代码销售市场，开发者可上架代码产品并从销售中获得约 78% 的收入。",
+        "ai_verdict": "likely",
+        "best_score": 0.9037447,
+        "created_at": "2026-11-02T00:00:12.644395+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-17T03:12:49.641896+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-21T00:00:16.761907+00:00",
+        "reviewed_at": "2026-11-17T03:12:49.641896+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-11-04T00:01:30.074714+00:00",
+        "support_count": 1
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "weebket.com",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Weeb Market - Earning More from Your Code: The Benefits of Selling on Weeb Market",
+        "stage": "dropped",
+        "domain": "weebket.com",
+        "created_at": "2026-11-17T02:17:07.8494+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:12:49.62223+00:00",
+        "drop_reason": "古早网站没有价值",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:12:49.62223+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://weebket.com/blog/earning-more-from-your-code:-the-benefits-of-selling-on-weeb-market",
+          "score": 0.9037447,
+          "title": "Weeb Market - Earning More from Your Code: The Benefits of Selling on Weeb Market",
+          "found_at": "2026-11-02T00:00:12.65725+00:00",
+          "from_ref": "mkkt.link",
+          "from_kind": "site",
+          "to_domain": "weebket.com",
+          "from_label": "Sell Coding Templates Online | MKKT"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 50,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "creativemarket.com",
+          "to_stage": "research",
+          "created_at": "2026-11-17T02:16:29.501213+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 67,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "creativemarket.com",
+          "to_stage": "observing",
+          "created_at": "2026-11-17T03:10:57.197505+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://bestgif.creativemarket.com/sell",
+        "note": "",
+        "depth": 2,
+        "title": "Sell your goods",
+        "domain": "creativemarket.com",
+        "status": "relevant",
+        "snippet": "Sell your goods\n\n# Turn your creative passion into opportunity\n\nJoin the world-class design marketplace that connects amazing creators like you with a community including millions of potential customers.\n\n# Earn Money Doing What You Love\n\n Learn how South African shop owner Nicky Laatz has earned over $1,000,000 selling her work on Creative Market. \n\n## Network Of 11 Million Members\n\nCreative Market is a platform to get your products in front of over 11 million members wherever they are.\n\n## Let’s Partner Up\n\nCreate great products and we’ll make sure the world sees, values, and buys them.\n\n## No Exclusivity Lock-In\n\nSell with us, on your own site, and beyond. There’s nothing to lose in letting us help promote your work.\n\n## Set Your Own Prices\n\nYou know the value of your work. Set your product’s prices and change them at anytime.\n\n## No Per-Product Approval\n\nCreate new products and update them whenever you like. Your products will go live instantly.\n\n## Instant Delivery\n\nWe’ll make sure your products are delivered safely and securely to your customers.\n\n##### All the tools you’ll need to manage your shop:\n\nTrack Stats — Stay on top of your products with up to the minute stats.\n\nKeep up with customers — They’re your customers, so we make it easy for you to stay in touch with them.\n\nManage support — Simple messaging system to respond to requests.\n\n##### Find your niche within our categories\n\n \n\n Graphics \n\n \n\n Fonts \n\n \n\n \n\n Illustrations \n\n \n\n Templates & Themes \n\n \n\n## Design",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "",
+        "found_via": "similar",
+        "ai_summary": "Creative Market 是数字设计资产市场，创作者可上架并定价销售作品，通过商品销售获得收入。",
+        "ai_verdict": "likely",
+        "best_score": 0.9153669,
+        "created_at": "2026-11-01T00:00:19.680262+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-20T00:00:21.911539+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-20T00:00:17.790872+00:00",
+        "reviewed_at": "2026-11-17T03:10:57.249142+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-11-03T00:01:41.128949+00:00",
+        "support_count": 2
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "creativemarket.com",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Sell your goods",
+        "stage": "observing",
+        "domain": "creativemarket.com",
+        "created_at": "2026-11-17T02:16:29.490327+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:10:57.191155+00:00",
+        "drop_reason": "",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:10:57.191155+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://bestgif.creativemarket.com/sell",
+          "score": 0.9153669,
+          "title": "Sell your goods",
+          "found_at": "2026-11-01T00:00:19.684505+00:00",
+          "from_ref": "creatormarket-nu.vercel.app",
+          "from_kind": "site",
+          "to_domain": "creativemarket.com",
+          "from_label": "Sell Digital Products & Templates Online — CreatorMarket"
+        },
+        {
+          "url": "https://ppquarantineprod01uit.creativemarket.com/sell",
+          "score": 0.8941767,
+          "title": "Sell your goods",
+          "found_at": "2026-11-20T00:00:21.915125+00:00",
+          "from_ref": "mkpm22.com",
+          "from_kind": "site",
+          "to_domain": "creativemarket.com",
+          "from_label": "Sell Digital Products on MKPM22 | Global Marketplace for Templates & Tools"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 19,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "findable.sh",
+          "to_stage": "research",
+          "created_at": "2026-10-30T06:06:58.6049+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 32,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "findable.sh",
+          "to_stage": "trial",
+          "created_at": "2026-10-30T07:39:28.195647+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        },
+        {
+          "id": 82,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "findable.sh",
+          "to_stage": "observing",
+          "created_at": "2026-11-17T03:24:16.770388+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "trial"
+        }
+      ],
+      "site": {
+        "url": "https://findable.sh/for-creators",
+        "note": "目前其还在开发，但concept有意思",
+        "depth": 1,
+        "title": "For creators — sell once, settle three ways, keep 95% | Findable",
+        "domain": "findable.sh",
+        "status": "relevant",
+        "snippet": "# Sell once. Settle three ways. Keep 95%.\n\nOne signed callable URL across every agent runtime. Buyers pay via Stripe ACP, Razorpay, or Tempo USDC at the wire. Findable retains 5%; the rest lands in your account on a daily cadence.\n\n## From 402 to your account.\n\n1. 01 Agent calls /v1/ / with no auth MCP\n2. 02 Findable issues HTTP 402 + WWW-Authenticate: Payment challenge 402\n3. 03 Agent presents Stripe ACP intent bound to the challenge ID PAY\n4. 04 Gateway verifies, proxies upstream, returns 200 + Payment-Receipt JWT OK\n5. 05 Hourly rollup · daily transfer to your account · receipt JWT cached 7 days SETTLE\n\n### Payout rail in 10 minutes\n\nPick your rail — Stripe, Razorpay, or Tempo — and complete KYC when you're ready to withdraw. Listing doesn't require a payout rail.\n\n### Hourly rollup, daily transfer\n\nCalls roll into a settlement every hour. Transfers initiate at 03:00 UTC daily, idempotent by settlement ID.\n\n### Full ledger in your dashboard\n\nEvery call carries paymentMethod, paymentRef, receiptId. Every settlement shows gross, fee, net, transfer ID.\n\n## 5% flat. The rest is yours.\n\nNo setup, no minimums, no per-listing floor. Creator hosts the runtime — Findable has no compute COGS, so 5% holds.\n\n| Marketplace | Take | Notes |\n| --- | --- | --- |\n| Findable | 5% | Flat. No setup, no minimums. Creator hosts the runtime. |\n| Anthropic Project Deal (research) | ~30% | Hosted, Claude-only. Research stage as of 2026-04-25. |\n| Agent37 | 20% | Hosted. Stripe-only. Indie comments",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "创作者获得 95%（Findable 收取 5%）",
+        "found_via": "similar",
+        "ai_summary": "Findable 是可收费调用的 API 市场，创作者托管运行环境并从调用收入中获得 95%。",
+        "ai_verdict": "likely",
+        "best_score": 0.8898891,
+        "created_at": "2026-10-28T04:09:03.535895+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-21T00:00:21.392839+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-03T00:00:16.517356+00:00",
+        "reviewed_at": "2026-11-17T03:24:34.985882+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-10-28T07:47:56.666517+00:00",
+        "support_count": 3
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "findable.sh",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "For creators — sell once, settle three ways, keep 95% | Findable",
+        "stage": "observing",
+        "domain": "findable.sh",
+        "created_at": "2026-10-30T06:06:58.584323+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:24:16.765947+00:00",
+        "drop_reason": "",
+        "feasibility": "可以尝试",
+        "payout_rate": "95%",
+        "payout_type": "市场分成",
+        "requirements": "",
+        "payout_method": "stripe",
+        "payout_duration": "永久",
+        "stage_changed_at": "2026-11-17T03:24:16.765947+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://findable.sh/for-creators",
+          "score": 0.8719017,
+          "title": "For creators — sell once, settle three ways, keep 95% | Findable",
+          "found_at": "2026-10-28T04:09:03.538907+00:00",
+          "from_ref": "try.direct",
+          "from_kind": "site",
+          "to_domain": "findable.sh",
+          "from_label": "TryDirect Publish"
+        },
+        {
+          "url": "https://findable.sh/for-creators",
+          "score": 0.880043,
+          "title": "For creators — sell once, settle three ways, keep 95% | Findable",
+          "found_at": "2026-11-21T00:00:19.352971+00:00",
+          "from_ref": "myclaude.sh",
+          "from_kind": "site",
+          "to_domain": "findable.sh",
+          "from_label": "Monetization Guide | myClaude"
+        },
+        {
+          "url": "https://findable.sh/for-creators",
+          "score": 0.8898891,
+          "title": "For creators — sell once, settle three ways, keep 95% | Findable",
+          "found_at": "2026-11-21T00:00:21.397359+00:00",
+          "from_ref": "entire.vc",
+          "from_kind": "site",
+          "to_domain": "findable.sh",
+          "from_label": "Get paid for your MCP tool — MCP Gate for creators"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 43,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "flowmarket.pro",
+          "to_stage": "research",
+          "created_at": "2026-11-17T02:14:20.743452+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 60,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "flowmarket.pro",
+          "to_stage": "observing",
+          "created_at": "2026-11-17T03:02:49.473402+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://flowmarket.pro/en/sell-n8n-automation",
+        "note": "",
+        "depth": 2,
+        "title": "Sell n8n Workflows & Automations | FlowMarket Marketplace",
+        "domain": "flowmarket.pro",
+        "status": "relevant",
+        "snippet": "Sell n8n Workflows & Automations | FlowMarket Marketplace\n\n# Sell your n8n workflows, installation and support services\n\nFlowMarket is the marketplace to sell your n8n workflows — ready-to-import templates, custom builds, assisted setup, and maintenance. Publish for free, get paid through Stripe Connect, with a tiered commission that drops from 13% to 5% as your sales grow.\n\n01\n\nStripe Connect\n\nPayouts through Stripe Connect to your bank account.\n\n02\n\nClear framework\n\nReadable rules for access, delivery, and responsibilities.\n\n03\n\nTiered commission\n\nFrom 13% down to 5% based on cumulative volume.\n\n## Four ways to sell, one account\n\nOffer custom work, setup, recurring support, or a ready-to-import JSON base. You choose the price, scope, and timeline.\n\n### Custom workflow\n\nStart from the buyer's need, build the workflow, then deliver it.\n\n### Assisted setup\n\nHelp the buyer install a workflow in their environment, with a template when useful.\n\n### Monthly maintenance\n\nA monthly package for monitoring, fixes, and questions after delivery.\n\n### Ready-to-import JSON base\n\nSell a ready-to-import n8n workflow, sometimes as a template. Simple to deliver and reusable for multiple buyers.\n\n## Publish in three steps\n\nSeller profile, guided listing, payment through Stripe Connect.\n\n01\n\n### Seller profile\n\nComplete your public profile and accept seller terms once before publishing.\n\n02\n\n### Publish the listing\n\nAdd the offer type, scope, prerequisites, price, and files. The preview updates",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "平台佣金从 13% 降至 5%",
+        "found_via": "similar",
+        "ai_summary": "FlowMarket 是 n8n 工作流与服务市场，开发者可上架模板、定制和维护服务并通过 Stripe Connect 收款。",
+        "ai_verdict": "likely",
+        "best_score": 0.9466344,
+        "created_at": "2026-11-02T00:00:17.704479+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-19T00:00:21.088003+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-18T00:00:30.829903+00:00",
+        "reviewed_at": "2026-11-17T02:09:56.228844+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-11-02T00:00:28.869757+00:00",
+        "support_count": 3
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "flowmarket.pro",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Sell n8n Workflows & Automations | FlowMarket Marketplace",
+        "stage": "observing",
+        "domain": "flowmarket.pro",
+        "created_at": "2026-11-17T02:14:20.733334+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:02:49.469654+00:00",
+        "drop_reason": "",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:02:49.469654+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://flowmarket.pro/en/sell-n8n-automation",
+          "score": 0.9466344,
+          "title": "Sell n8n Workflows & Automations | FlowMarket Marketplace",
+          "found_at": "2026-11-02T00:00:17.710387+00:00",
+          "from_ref": "aimarket24.pro",
+          "from_kind": "site",
+          "to_domain": "flowmarket.pro",
+          "from_label": "Sell n8n Workflows and Automation Templates | AIMarket24"
+        },
+        {
+          "url": "https://flowmarket.pro/en/n8n-tutorials-guide/how-to-sell-your-n8n-workflows-online",
+          "score": 0.9131081,
+          "title": "How to Sell Your n8n Workflows Online | FlowMarket",
+          "found_at": "2026-11-19T00:00:19.335756+00:00",
+          "from_ref": "n8nhub.work",
+          "from_kind": "site",
+          "to_domain": "flowmarket.pro",
+          "from_label": "n8nhub.work — Buy & Sell n8n Automation Workflows | Earn from n8n"
+        },
+        {
+          "url": "https://flowmarket.pro/en/n8n-workflow-setup",
+          "score": 0.9411737,
+          "title": "n8n workflow setup guide | FlowMarket",
+          "found_at": "2026-11-19T00:00:21.091958+00:00",
+          "from_ref": "n8nmarkets.com",
+          "from_kind": "site",
+          "to_domain": "flowmarket.pro",
+          "from_label": "Buy n8n Workflows From Verified Automation Builders"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 1,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "mcpize.com",
+          "to_stage": "research",
+          "created_at": "2026-10-28T07:50:46.65542+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 2,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "mcpize.com",
+          "to_stage": "trial",
+          "created_at": "2026-10-28T07:51:17.357665+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        },
+        {
+          "id": 3,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "mcpize.com",
+          "to_stage": "research",
+          "created_at": "2026-10-28T07:51:20.2501+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "trial"
+        },
+        {
+          "id": 10,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "mcpize.com",
+          "to_stage": "trial",
+          "created_at": "2026-10-29T10:08:11.805236+00:00",
+          "created_by": "pheliazhang",
+          "from_stage": "research"
+        },
+        {
+          "id": 79,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "mcpize.com",
+          "to_stage": "observing",
+          "created_at": "2026-11-17T03:20:07.710516+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "trial"
+        }
+      ],
+      "site": {
+        "url": "https://mcpize.com/alternatives/apify",
+        "note": "",
+        "depth": 0,
+        "title": "Apify MCP: Web Scraping Platform Guide, Monetization & Comparison (2026)",
+        "domain": "mcpize.com",
+        "status": "relevant",
+        "snippet": "Apify MCP: Web Scraping Platform Guide, Monetization & Comparison (2026)\n\n# Apify MCP: Web Scraping Platform\n\nEverything you need to know about Apify MCP — the leading platform for web scraping MCP servers. With 7,000+ MCP servers, 80% revenue share, and the best affiliate program (20-30% recurring).\n\n7,000+ MCP Servers 11,000+ Actors 80% Revenue Share 20-30% Affiliate\n\n7,000+ MCP Servers\n\n11,000+ Actors\n\n$500K+ Monthly Payouts\n\n36K+ Monthly Developers\n\n## What is Apify MCP?\n\nApify is a web scraping and automation platform that has expanded into the MCP ecosystem. They offer 7,000+ MCP servers and 11,000+ Actors (cloud-based web scraping tools) that developers can build, deploy, and monetize.\n\nApify specializes in web scraping MCP servers — tools that extract data from websites, automate browser tasks, and process web content. If you're building MCP servers for data extraction or web automation, Apify is a strong choice. For general-purpose MCP servers, MCPize delivers a flat 80% payout with no compute costs deducted from your earnings.\n\n### Web Scraping Focus\n\nSpecialized in data extraction, browser automation, and web scraping MCP tools\n\n### 11,000+ Actors\n\nMassive library of cloud-based scraping tools available as MCP servers\n\n### 36K+ Developers\n\nLarge active community with $500K+ monthly payouts to developers\n\n### Free\n\n$0/mo\n\n- $5 platform credits/month\n- Access to 11,000+ Actors\n- Basic support\n\n### Starter\n\n$39/mo\n\n- $39 platform credits included\n- Standard support\n-",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "80% 收入分成",
+        "found_via": "similar",
+        "ai_summary": "MCPize 是 MCP 服务器平台，页面明确称其为创作者提供 80% 收入分成，且不从收益中扣除计算成本。",
+        "ai_verdict": "likely",
+        "best_score": 0.9442372,
+        "created_at": "2026-10-28T04:18:00.516221+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-17T03:20:07.743054+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-10-28T07:47:01.055926+00:00",
+        "reviewed_at": "2026-11-17T03:20:07.743054+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-10-28T04:18:21.50645+00:00",
+        "support_count": 5
+      },
+      "links": [
+        {
+          "id": 1,
+          "url": "https://mcpize.com/",
+          "note": "",
+          "title": "官网",
+          "domain": "mcpize.com",
+          "created_at": "2026-10-29T10:08:01.605518+00:00",
+          "created_by": "pheliazhang"
+        }
+      ],
+      "owners": [
+        {
+          "domain": "mcpize.com",
+          "username": "pheliazhang"
+        },
+        {
+          "domain": "mcpize.com",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Apify MCP: Web Scraping Platform Guide, Monetization & Comparison (2026)",
+        "stage": "observing",
+        "domain": "mcpize.com",
+        "created_at": "2026-10-28T07:50:46.643498+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:20:07.703702+00:00",
+        "drop_reason": "",
+        "feasibility": "能",
+        "payout_rate": "80%",
+        "payout_type": "模版分成",
+        "requirements": "无",
+        "payout_method": "stripe",
+        "payout_duration": "永久",
+        "stage_changed_at": "2026-11-17T03:20:07.703702+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://mcpize.com/alternatives/apify",
+          "score": 0.9324219,
+          "title": "Apify MCP: Web Scraping Platform Guide, Monetization & Comparison (2026)",
+          "found_at": "2026-10-28T04:18:00.521282+00:00",
+          "from_ref": "apify.com",
+          "from_kind": "site",
+          "to_domain": "mcpize.com",
+          "from_label": "Apify Actor Developers"
+        },
+        {
+          "url": "https://mcpize.com/alternatives/apify",
+          "score": 0.9418213,
+          "title": "Apify MCP: Web Scraping Platform Guide, Monetization & Comparison (2026)",
+          "found_at": "2026-10-28T12:50:21.848426+00:00",
+          "from_ref": "nanoclaw-passive.vercel.app",
+          "from_kind": "site",
+          "to_domain": "mcpize.com",
+          "from_label": "Idea: Apify MCP Server Actor — Agent-Native Data Tools with Pay-Per-Event"
+        },
+        {
+          "url": "https://mcpize.com/alternatives/apify",
+          "score": 0.9442372,
+          "title": "Apify MCP: Web Scraping Platform Guide, Monetization & Comparison (2026)",
+          "found_at": "2026-10-29T00:00:12.896141+00:00",
+          "from_ref": "gitconnected.com",
+          "from_kind": "site",
+          "to_domain": "mcpize.com",
+          "from_label": "Medium"
+        },
+        {
+          "url": "https://mcpize.com/alternatives/apify",
+          "score": 0.9263381,
+          "title": "Apify MCP: Web Scraping Platform Guide, Monetization & Comparison (2026)",
+          "found_at": "2026-10-31T00:00:18.196197+00:00",
+          "from_ref": "proxies.sx",
+          "from_kind": "site",
+          "to_domain": "mcpize.com",
+          "from_label": "Best Apify Store Alternatives in 2026: USDC-Powered Scraping Marketplace | PROXIES.SX"
+        },
+        {
+          "url": "https://mcpize.com/alternatives/apify",
+          "score": 0.9291936,
+          "title": "Apify MCP: Web Scraping Platform Guide, Monetization & Comparison (2026)",
+          "found_at": "2026-10-31T00:00:20.031443+00:00",
+          "from_ref": "referly.so",
+          "from_kind": "site",
+          "to_domain": "mcpize.com",
+          "from_label": "Apify Affiliate Program — 30% Recurring Commission, 60-Day Cookie"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 54,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "myclaude.sh",
+          "to_stage": "research",
+          "created_at": "2026-11-17T02:17:23.090267+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 71,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "myclaude.sh",
+          "to_stage": "observing",
+          "created_at": "2026-11-17T03:13:36.30347+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://www.myclaude.sh/docs/creators/monetization",
+        "note": "",
+        "depth": 2,
+        "title": "Monetization Guide | myClaude",
+        "domain": "myclaude.sh",
+        "status": "relevant",
+        "snippet": "Monetization Guide | myClaude\n\n# Monetization Guide\n\nMyClaude creators receive 92% of each sale via Stripe Connect. Free products build reputation; paid products build revenue.\n\nHow-To Guide\n\nMyClaude creators receive 92% of each sale via Stripe Connect. Free products build reputation; paid products build revenue.\n\nThis guide covers the revenue model, how to connect Stripe, pricing strategies that work, and the mechanics of getting paid. Start with the revenue model — it informs every pricing decision.\n\n## Revenue model\n\nEvery paid transaction on MyClaude follows the same split:\n\n| Component | Rate | Notes |\n| --- | --- | --- |\n| Creator revenue | 92% of sale price | Paid out via Stripe Connect |\n| Platform fee | 8% of sale price | Covers infrastructure, content scanning, payments |\n| Stripe processing | ~2.9% + $0.30 | Deducted from creator's 92% by Stripe |\n\nOn a $20 sale:\n\n- Buyer pays: $20.00\n- Platform receives: $1.60 (8%)\n- Creator receives before Stripe: $18.40 (92%)\n- Stripe deducts: ~$0.88 (2.9% + $0.30)\n- Creator net: ~$17.52\n\nFree products have no fees and no revenue. They are a tool for building reputation, downloads, and reviews — which convert into paid product sales.\n\n## Free vs. paid\n\nFree and paid are not opposites. They are a strategy.\n\n| Dimension | Free | Paid |\n| --- | --- | --- |\n| Barrier to install | None | Requires payment decision |\n| Downloads | Higher | Lower |\n| Stripe required | No | Yes |\n| Builds reviews | Yes | Yes |\n| Builds revenue | No | Ye",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "创作者获得每笔销售额的 92%（Stripe 手续费另从中扣除）",
+        "found_via": "similar",
+        "ai_summary": "MyClaude 是 Claude 技能与产品交易平台，创作者上架付费产品后可获得销售分成。",
+        "ai_verdict": "likely",
+        "best_score": 0.8901702,
+        "created_at": "2026-11-03T00:00:15.959428+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-17T03:13:36.31995+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-21T00:00:19.574327+00:00",
+        "reviewed_at": "2026-11-17T03:13:36.31995+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-11-05T00:01:29.578639+00:00",
+        "support_count": 1
+      },
+      "links": [
+        {
+          "id": 2,
+          "url": "https://www.myclaude.sh/explore",
+          "note": "有人上传skill但付费的skill完全没有人购买",
+          "title": "",
+          "domain": "myclaude.sh",
+          "created_at": "2026-11-17T02:27:10.822224+00:00",
+          "created_by": "xinghuang738"
+        }
+      ],
+      "owners": [
+        {
+          "domain": "myclaude.sh",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Monetization Guide | myClaude",
+        "stage": "observing",
+        "domain": "myclaude.sh",
+        "created_at": "2026-11-17T02:17:23.075469+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:13:36.299959+00:00",
+        "drop_reason": "",
+        "feasibility": "能做，但目前由于skill付费欲望低，收益可能性低，需要观察",
+        "payout_rate": "92%",
+        "payout_type": "市场分成",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:13:36.299959+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://www.myclaude.sh/docs/creators/monetization",
+          "score": 0.8901702,
+          "title": "Monetization Guide | myClaude",
+          "found_at": "2026-11-03T00:00:15.973418+00:00",
+          "from_ref": "findable.sh",
+          "from_kind": "site",
+          "to_domain": "myclaude.sh",
+          "from_label": "For creators — sell once, settle three ways, keep 95% | Findable"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 46,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "n8nmarkets.com",
+          "to_stage": "research",
+          "created_at": "2026-11-17T02:15:06.006763+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 63,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "n8nmarkets.com",
+          "to_stage": "observing",
+          "created_at": "2026-11-17T03:05:43.683553+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://n8nmarkets.com/en/buy-n8n-workflows",
+        "note": "",
+        "depth": 2,
+        "title": "Buy n8n Workflows From Verified Automation Builders",
+        "domain": "n8nmarkets.com",
+        "status": "relevant",
+        "snippet": "Home Templates Pricing Blog\n\nTemplates\n\nResources\n\nSearch workflows...⌘K Pricing Login Sign Up\n\nHome\n\nResources\n\nBuy n8n Workflows From Verified Automation Builders\n\n# Buy n8n Workflows From Verified Automation Builders\n\nBuilding a robust automation from scratch takes days; buying a proven one takes minutes. n8n Markets connects you with verified builders who sell tested workflow JSON files, complete with setup notes and support. Not sure what you need? Compare template categories or talk to an n8n expert first.\n\nOn this page\n\n1. 1. At a glance\n2. 2. What You Get With a Purchase\n3. 3. Buyer Protection and Payment\n4. 4. Buy, Customise, or Commission\n5. 5. In-depth guide\n6. 6. Frequently asked questions\n\n## At a glance\n\nSummary of Buy n8n Workflows From Verified Automation Builders\n\n| Topic | Key takeaway |\n| --- | --- |\n| What You Get With a Purchase | Every paid workflow ships as importable JSON plus a setup guide listing required credentials, API scopes, and known rate limits. |\n| Buyer Protection and Payment | Checkout is secure, prices display in your local currency, and delivery is instant after payment. |\n| Buy, Customise, or Commission | Three routes: buy an off-the-shelf workflow, buy then pay the seller for customisation, or post a job and receive proposals from builders. |\n\n## What You Get With a Purchase #\n\nEvery paid workflow ships as importable JSON plus a setup guide listing required credentials, API scopes, and known rate limits. Sellers document the node chain",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "",
+        "found_via": "similar",
+        "ai_summary": "这是 n8n 工作流交易市场，连接买家与出售工作流的开发者，开发者可通过销售模板赚钱。",
+        "ai_verdict": "likely",
+        "best_score": 0.9475244,
+        "created_at": "2026-11-02T00:00:17.765607+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-19T00:00:19.208294+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-19T00:00:21.295612+00:00",
+        "reviewed_at": "2026-11-17T03:05:43.698878+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-11-02T00:00:36.513781+00:00",
+        "support_count": 3
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "n8nmarkets.com",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Buy n8n Workflows From Verified Automation Builders",
+        "stage": "observing",
+        "domain": "n8nmarkets.com",
+        "created_at": "2026-11-17T02:15:05.979468+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:05:43.680502+00:00",
+        "drop_reason": "",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:05:43.680502+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://n8nmarkets.com/en/buy-n8n-workflows",
+          "score": 0.94248605,
+          "title": "Buy n8n Workflows From Verified Automation Builders",
+          "found_at": "2026-11-02T00:00:17.770697+00:00",
+          "from_ref": "aimarket24.pro",
+          "from_kind": "site",
+          "to_domain": "n8nmarkets.com",
+          "from_label": "Sell n8n Workflows and Automation Templates | AIMarket24"
+        },
+        {
+          "url": "https://n8nmarkets.com/en/buy-n8n-workflows",
+          "score": 0.9475244,
+          "title": "Buy n8n Workflows From Verified Automation Builders",
+          "found_at": "2026-11-18T00:00:32.490378+00:00",
+          "from_ref": "thenocodemarketplace.com",
+          "from_kind": "site",
+          "to_domain": "n8nmarkets.com",
+          "from_label": "n8n Workflows Marketplace - Buy & Sell n8n Workflows | Automation Workflows"
+        },
+        {
+          "url": "https://n8nmarkets.com/en/buy-n8n-workflows",
+          "score": 0.92180115,
+          "title": "Buy n8n Workflows From Verified Automation Builders",
+          "found_at": "2026-11-19T00:00:19.212544+00:00",
+          "from_ref": "n8nhub.work",
+          "from_kind": "site",
+          "to_domain": "n8nmarkets.com",
+          "from_label": "n8nhub.work — Buy & Sell n8n Automation Workflows | Earn from n8n"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 48,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "promptvm.ai",
+          "to_stage": "research",
+          "created_at": "2026-11-17T02:15:28.657947+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 65,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "promptvm.ai",
+          "to_stage": "observing",
+          "created_at": "2026-11-17T03:07:53.492366+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        }
+      ],
+      "site": {
+        "url": "https://promptvm.ai/for-creators.html",
+        "note": "",
+        "depth": 2,
+        "title": "Sell your prompts on PromptVM — Earn from your AI expertise",
+        "domain": "promptvm.ai",
+        "status": "relevant",
+        "snippet": "Sell your prompts on PromptVM — Earn from your AI expertise\n\n# Turn your prompt expertise into income.\n\nPublish your best prompts to the PromptVM marketplace. Set your price. Get paid directly to your bank via Stripe Connect.\n\n## From prompt to paycheck in four steps.\n\n1\n\n### Create your prompts\n\nWrite and refine prompts in the PromptVM editor. Version control tracks every iteration.\n\n2\n\n### Publish to the marketplace\n\nToggle any prompt to public. Add a description, tags, and category so buyers find you.\n\n3\n\n### Set your price\n\nChoose one-time purchase, monthly subscription, or free. You control the pricing.\n\n4\n\n### Get paid via Stripe\n\nConnect your Stripe account once. Earnings are deposited directly to your bank.\n\n### Creator dashboard with analytics\n\nTrack views, purchases, revenue, and ratings in real time.\n\n### One-time sales or subscriptions\n\nSell snapshots or living prompts that update as you improve them.\n\n### Stripe Connect payouts\n\nEarnings go directly to your bank account. No manual invoicing.\n\n### Verified creator badge\n\nBuild trust with buyers. Verified creators get higher visibility.\n\n### Featured placement\n\nTop-rated creators get promoted on the homepage and category pages.\n\n### Publish via web, CLI, or SDK\n\nUse whatever workflow fits you. Publish from the editor, terminal, or programmatically.\n\n## Your prompts are worth more than you think.\n\nThree realistic scenarios based on marketplace activity. Your results will vary.\n\nCasual creator\n\n### Side project\n\n$125",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "",
+        "found_via": "similar",
+        "ai_summary": "PromptVM 自营提示词市场，创作者可自行定价并通过 Stripe Connect 收取提示词销售或订阅收入，摘录未说明平台分成比例。",
+        "ai_verdict": "likely",
+        "best_score": 0.9279775,
+        "created_at": "2026-11-01T00:00:16.287587+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-17T03:07:53.510653+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-19T00:00:24.63035+00:00",
+        "reviewed_at": "2026-11-17T03:07:53.510653+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-11-01T00:00:49.640618+00:00",
+        "support_count": 1
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "promptvm.ai",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Sell your prompts on PromptVM — Earn from your AI expertise",
+        "stage": "observing",
+        "domain": "promptvm.ai",
+        "created_at": "2026-11-17T02:15:28.642583+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:07:53.4788+00:00",
+        "drop_reason": "",
+        "feasibility": "",
+        "payout_rate": "",
+        "payout_type": "",
+        "requirements": "",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:07:53.4788+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://promptvm.ai/for-creators.html",
+          "score": 0.9279775,
+          "title": "Sell your prompts on PromptVM — Earn from your AI expertise",
+          "found_at": "2026-11-01T00:00:16.301413+00:00",
+          "from_ref": "prompt-vault-mu-tawny.vercel.app",
+          "from_kind": "site",
+          "to_domain": "promptvm.ai",
+          "from_label": "Become a Creator — PromptVault"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 15,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "toolgrid.io",
+          "to_stage": "research",
+          "created_at": "2026-10-30T06:04:50.119101+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 36,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "toolgrid.io",
+          "to_stage": "trial",
+          "created_at": "2026-10-30T07:50:47.659045+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        },
+        {
+          "id": 80,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "toolgrid.io",
+          "to_stage": "observing",
+          "created_at": "2026-11-17T03:21:38.930188+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "trial"
+        }
+      ],
+      "site": {
+        "url": "https://www.toolgrid.io/creators",
+        "note": "",
+        "depth": 1,
+        "title": "Tool Marketplace for Creators: Build, Publish & Earn from Monetize Online Tools | ToolGrid.io",
+        "domain": "toolgrid.io",
+        "status": "relevant",
+        "snippet": "Tool Marketplace for Creators: Build, Publish & Earn from Monetize Online Tools | ToolGrid.io\n\nCreator payout\n\nUp to 55%\n\nWe share up to 55% of qualifying revenue with creators. ToolGrid monetizes real tool runs (not only views), so payouts can be higher.\n\nExact payout depends on usage mix.\n\n# Build and publish web tools. Monetize them as they run.\n\nToolGrid is a developer tools platform and online tool marketplace: creators ship real web tools, and we provide the engines, infrastructure, and distribution to run them at scale, plus shared revenue so you can monetize without running a separate storefront.\n\nKnow a builder who should publish here?\n\nWhat creators get\n\nA marketplace for creators who want to publish once and earn as users run their work, not manage infra like a full product company.\n\nDual-stream earnings\n\nMonetize lightweight runs and premium workloads: ad-revenue share plus subscription dividends.\n\nPrivacy & compliance\n\nDefaults and patterns that keep user trust high while you stay focused on the tool.\n\nGlobal distribution\n\nWe host web tools and route traffic so your build reaches users, not just your GitHub stars.\n\nBuilt for developers turning small browser apps into tools that make money with minimal setup and real distribution.\n\n## Build and publish in three steps\n\nFrom a repo or upload to live tools on ToolGrid, with engines and infrastructure included, no custom hosting project required.\n\n### Connect GitHub or upload your build\n\nBring your full web tool with",
+        "ai_model": "azure_ai/gpt-6-luna",
+        "ai_payout": "最高可分配合格收入的 55%",
+        "found_via": "similar",
+        "ai_summary": "ToolGrid 是网页工具市场，开发者发布工具后可按实际使用获得广告收入分成和订阅收入分成，最高为合格收入的 55%。",
+        "ai_verdict": "likely",
+        "best_score": 0.91898614,
+        "created_at": "2026-10-28T04:09:03.427598+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-20T00:00:20.223471+00:00",
+        "ai_category": "marketplace_share",
+        "expanded_at": "2026-11-02T00:00:15.353116+00:00",
+        "reviewed_at": "2026-11-17T03:21:38.948307+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": "2026-10-28T04:19:03.028506+00:00",
+        "support_count": 2
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "toolgrid.io",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "Tool Marketplace for Creators: Build, Publish & Earn from Monetize Online Tools | ToolGrid.io",
+        "stage": "observing",
+        "domain": "toolgrid.io",
+        "created_at": "2026-10-30T06:04:50.107543+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:21:38.925822+00:00",
+        "drop_reason": "",
+        "feasibility": "可以考虑，但需要通过审核，可能是个难题",
+        "payout_rate": "55%",
+        "payout_type": "模版分成",
+        "requirements": "需要审核获取早期access",
+        "payout_method": "",
+        "payout_duration": "",
+        "stage_changed_at": "2026-11-17T03:21:38.925822+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://www.toolgrid.io/creators",
+          "score": 0.87360907,
+          "title": "Tool Marketplace for Creators: Build, Publish & Earn from Monetize Online Tools | ToolGrid.io",
+          "found_at": "2026-10-28T04:09:03.433835+00:00",
+          "from_ref": "try.direct",
+          "from_kind": "site",
+          "to_domain": "toolgrid.io",
+          "from_label": "TryDirect Publish"
+        },
+        {
+          "url": "https://www.toolgrid.io/creators",
+          "score": 0.91898614,
+          "title": "Tool Marketplace for Creators: Build, Publish & Earn from Monetize Online Tools | ToolGrid.io",
+          "found_at": "2026-11-20T00:00:20.22902+00:00",
+          "from_ref": "toolstudio.ai",
+          "from_kind": "site",
+          "to_domain": "toolgrid.io",
+          "from_label": "Build AI Tools & Earn Money | Toolstudio for Creators"
+        }
+      ]
+    },
+    {
+      "logs": [
+        {
+          "id": 24,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "try.direct",
+          "to_stage": "research",
+          "created_at": "2026-10-30T06:09:30.577603+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": null
+        },
+        {
+          "id": 28,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "try.direct",
+          "to_stage": "trial",
+          "created_at": "2026-10-30T06:25:05.890925+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "research"
+        },
+        {
+          "id": 83,
+          "url": "",
+          "body": "",
+          "kind": "stage",
+          "hours": null,
+          "domain": "try.direct",
+          "to_stage": "observing",
+          "created_at": "2026-11-17T03:25:53.406867+00:00",
+          "created_by": "xinghuang738",
+          "from_stage": "trial"
+        }
+      ],
+      "site": {
+        "url": "https://try.direct/publish",
+        "note": "每次付费部署 75%，大部分部署也是免费的",
+        "depth": 0,
+        "title": "TryDirect Publish",
+        "domain": "try.direct",
+        "status": "relevant",
+        "snippet": "Deployment Approaches | TryDirect\n\n## Deployment Approaches\n\nHere at TryDirect we offer following deployment approaches:\n\n1. Single Application per VPS: Deploying one application per small VPS is a straightforward approach. Platforms like TryDirect can automate this process by creating a VPS and installing the selected application using Docker containers. Advantages: Isolation of applications, reducing potential conflicts. Simplified troubleshooting and maintenance. Considerations: May lead to underutilization of resources if each application doesn't fully use the VPS's capacity. Potentially higher costs due to multiple VPS instances. \n2. Multiple Applications on a Single Server: Deploying multiple applications on a single, more powerful server can be achieved using tools like Stack Builder, which allows you to compose and deploy multi-container applications. Advantages: Better resource utilization. Cost-effective, as fewer servers are needed. Considerations: Requires careful management to prevent resource contention. Potential for conflicts between applications if not properly isolated. Greater complexity in configuration and maintenance. \n\n## Why Docker™?\n\nDocker containers provide environment isolation, ensuring that each application runs with its specific dependencies without interfering with the host OS or other containers. This isolation enhances security, simplifies deployment, and ensures consistent performance across different environments.\n\n## Management Tools and P",
+        "ai_model": "",
+        "ai_payout": "",
+        "found_via": "seed",
+        "ai_summary": "",
+        "ai_verdict": null,
+        "best_score": 0.9408529,
+        "created_at": "2026-10-28T03:35:53.416657+00:00",
+        "created_by": null,
+        "updated_at": "2026-11-17T03:26:00.47027+00:00",
+        "ai_category": "",
+        "expanded_at": "2026-10-28T04:09:03.545086+00:00",
+        "reviewed_at": "2026-11-17T03:26:00.47027+00:00",
+        "reviewed_by": "xinghuang738",
+        "ai_checked_at": null,
+        "support_count": 1
+      },
+      "links": [],
+      "owners": [
+        {
+          "domain": "try.direct",
+          "username": "xinghuang738"
+        }
+      ],
+      "project": {
+        "name": "TryDirect Publish",
+        "stage": "observing",
+        "domain": "try.direct",
+        "created_at": "2026-10-30T06:09:30.548169+00:00",
+        "created_by": "xinghuang738",
+        "updated_at": "2026-11-17T03:25:53.402956+00:00",
+        "drop_reason": "",
+        "feasibility": "能做",
+        "payout_rate": "75%",
+        "payout_type": "模版分成",
+        "requirements": "暂时没看见",
+        "payout_method": "stripe",
+        "payout_duration": "永久",
+        "stage_changed_at": "2026-11-17T03:25:53.402956+00:00"
+      },
+      "sources": [
+        {
+          "url": "https://try.direct/explains/deployment-approaches",
+          "score": 0.9408529,
+          "title": "Deployment Approaches | TryDirect",
+          "found_at": "2026-10-29T00:00:15.716212+00:00",
+          "from_ref": "linkedin.com/feed",
+          "from_kind": "site",
+          "to_domain": "try.direct",
+          "from_label": "🌟 Tips for beginners: How to get started with TryDirect? If you're new to TryDirect, don't worry - getting started is easier than you think! | TryDirect"
+        }
+      ]
+    }
+  ],
+  "datatable": "main",
+  "workspace": "peguni",
+  "extracted_at": "2026-12-01T03:29:21.497223+00:00"
+}
