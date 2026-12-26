@@ -43,6 +43,12 @@ export const FRIENDS: Friend[] = [
     avatar: "https://wang618.cn/logo.gif",
     desc: "爱生活、爱摸鱼",
   },
+  {
+    name: "Amiya的书桌",
+    href: "https://blog.sayori.org/",
+    avatar: "https://blog.sayori.org/assets/profile/avatar-sayori.jpg",
+    desc: "Amiya_desi的博客站，会记录一个真实的想要分享的人，欢迎！",
+  },
 ];
 
 export const MY_CARD = {
