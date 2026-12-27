@@ -106,6 +106,11 @@ export const MAP_LINES: MapLine[] = [
         kind: "方法",
         takeaway: "出钱和出力怎么按风险阶段分股，以及怎么提前谈好止损和工资",
       },
+      {
+        slug: "lean-validation-attribution",
+        kind: "方法",
+        takeaway: "表单验证有点击没订阅，换成自建表单加 Umami 才分得清真人",
+      },
     ],
   },
   {

@@ -2,7 +2,7 @@
 author: koukyo
 pubDatetime: 2026-12-10T22:50:00+08:00
 title: 朋友一起创业到底该怎么分配股权？
-featured: true
+featured: false
 draft: false
 tags:
   - 创业
