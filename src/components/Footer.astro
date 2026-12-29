@@ -1,0 +1,44 @@
+---
+import type { HTMLAttributes } from "astro/types";
+import Socials from "./Socials.astro";
+import TravellingsBadge from "./TravellingsBadge.astro";
+import FriendsBadge from "./FriendsBadge.astro";
+import BlogsClubRank from "./BlogsClubRank.astro";
+
+const currentYear = new Date().getFullYear();
+
+type Props = {
+  noMarginTop?: boolean;
+} & HTMLAttributes<"footer">;
+
+const { noMarginTop = false, class: className, ...attrs } = Astro.props;
+---
+
+<footer
+  class:list={["app-layout", { "mt-auto": !noMarginTop }, className]}
+  {...attrs}
+>
+  <div
+    class:list={[
+      "py-6 sm:py-4",
+      "border-t border-border",
+      "flex flex-col items-center justify-between sm:flex-row-reverse",
+    ]}
+  >
+    <div class="flex items-center gap-1">
+      <Socials />
+    </div>
+    <div class="mt-2 flex gap-2 sm:mt-0">
+      <FriendsBadge />
+      <TravellingsBadge />
+    </div>
+  </div>
+  <div
+    class="flex flex-col items-center gap-3 pb-6 text-sm text-foreground/70 sm:flex-row sm:justify-between sm:pb-5"
+  >
+    <BlogsClubRank />
+    <p class="whitespace-nowrap sm:order-first">
+      Copyright &#169; {currentYear} | All rights reserved.
+    </p>
+  </div>
+</footer>

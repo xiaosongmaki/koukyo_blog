@@ -1,0 +1,102 @@
+---
+// 博阅榜（BlogsClub）今日访客数，数据来自 ?type=json 接口的 uv。
+// 接口只认 koukyo.site 发起的请求，其他域名（Vercel 预览、本地）显示示例数据。
+---
+
+<a
+  data-blogsclub
+  href="https://www.blogsclub.org/rank.html"
+  target="_blank"
+  rel="noopener"
+  title="博阅榜"
+  class="group inline-flex items-center gap-2.5 text-sm whitespace-nowrap text-foreground/70 transition-colors hover:text-foreground"
+>
+  <span aria-hidden="true" class="relative flex size-2">
+    <span class="bc-pulse absolute inset-0 rounded-full bg-accent"></span>
+    <span class="relative size-2 rounded-full bg-accent/80"></span>
+  </span>
+  <span>
+    今天有
+    <span
+      data-bc-uv
+      class="font-semibold text-foreground tabular-nums transition-colors group-hover:text-accent"
+      >—</span
+    >
+    位读者来过
+  </span>
+  <span data-bc-demo hidden class="text-xs text-accent">示例</span>
+</a>
+
+<style>
+  /* 像「在线」指示灯一样缓慢呼吸，不抢正文的注意力。 */
+  .bc-pulse {
+    animation: bc-pulse 3s ease-out infinite;
+  }
+  @keyframes bc-pulse {
+    0% {
+      transform: scale(1);
+      opacity: 0.45;
+    }
+    70%,
+    100% {
+      transform: scale(2.6);
+      opacity: 0;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .bc-pulse {
+      animation: none;
+      opacity: 0;
+    }
+  }
+</style>
+
+<script>
+  const API = "https://www.blogsclub.org/badge/koukyo.site?type=json";
+  const HOST = "koukyo.site";
+  const DEMO_UV = 93;
+
+  // ClientRouter 切页时模块不会重新执行，先用上一次的数字填上，避免闪烁。
+  let cached: number | undefined;
+
+  function parse(data: unknown): number | undefined {
+    if (!data || typeof data !== "object") return;
+    const { code, uv } = data as Record<string, unknown>;
+    if (code !== 200 || typeof uv !== "number") return;
+    if (!Number.isFinite(uv) || uv < 0) return;
+    return uv;
+  }
+
+  function render(root: HTMLElement, uv: number) {
+    root.querySelector("[data-bc-uv]")!.textContent =
+      uv.toLocaleString("zh-CN");
+  }
+
+  async function load() {
+    const root = document.querySelector<HTMLElement>("[data-blogsclub]");
+    if (!root) return;
+
+    if (location.hostname !== HOST) {
+      root.querySelector<HTMLElement>("[data-bc-demo]")!.hidden = false;
+      render(root, DEMO_UV);
+      return;
+    }
+
+    if (cached !== undefined) render(root, cached);
+    try {
+      // credentials: "include" 是接口要求，带上才会通过访客验证并计入访客。
+      const res = await fetch(API, {
+        credentials: "include",
+        signal: AbortSignal.timeout(8000),
+      });
+      const uv = res.ok ? parse(await res.json()) : undefined;
+      if (uv === undefined) return;
+      cached = uv;
+      if (root.isConnected) render(root, uv);
+    } catch {
+      // 失败时保留「—」，链接照常可用。
+    }
+  }
+
+  document.addEventListener("astro:page-load", load);
+</script>

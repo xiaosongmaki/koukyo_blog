@@ -1,0 +1,67 @@
+---
+// Closes the article body, before the Map lines and the newsletter.
+import IconCoffee from "@/assets/icons/IconCoffee.svg";
+import { TIP_URL } from "@/config";
+---
+
+<aside class="tip" aria-label="打赏" data-pagefind-ignore>
+  <p class="tip-copy">如果这篇对你有帮助，可以请我喝杯咖啡。</p>
+  <a
+    href={TIP_URL}
+    target="_blank"
+    rel="noopener"
+    class="tip-link"
+    data-umami-event="tip-click"
+    data-umami-event-source="post"
+  >
+    <IconCoffee class="tip-icon" aria-hidden="true" />
+    请我喝杯咖啡
+  </a>
+</aside>
+
+<style>
+  .tip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1.5rem;
+    margin-top: 2.5rem;
+    color: var(--foreground);
+  }
+  .tip-copy {
+    margin: 0;
+    font-size: 0.9375rem;
+    line-height: 1.8;
+    color: color-mix(in srgb, var(--foreground) 80%, var(--background));
+  }
+  .tip-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    height: 2.5rem;
+    padding-inline: 0.875rem 1.125rem;
+    border: 1px solid
+      color-mix(in srgb, var(--foreground) 30%, var(--background));
+    border-radius: 8px;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    white-space: nowrap;
+    transition:
+      border-color 150ms,
+      color 150ms;
+  }
+  .tip-icon {
+    width: 1.125rem;
+    height: 1.125rem;
+    flex-shrink: 0;
+  }
+  .tip-link:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .tip-link:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+</style>
